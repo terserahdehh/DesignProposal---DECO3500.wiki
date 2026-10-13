@@ -14,7 +14,7 @@ PulseBand is our DECO3500 Social & Mobile Computing concert wearable proof of co
 | [[Prototype and Usage Guide]] | Code structure, setup, multi-user use and real versus simulated functions |
 | [[Evaluation and Iteration]] | Findings, resulting changes, technical checks and the next user evaluation |
 | [[Ethical Considerations]] | Ethical Disclaimer analysis of autonomy, location, inclusion, safety and research data |
-| [[Stand-up and Progress Records]] | A current evidence-based snapshot and a format for actual meeting records |
+| [[Standup and Progress Records]] | A current evidence-based snapshot and a format for actual meeting records |
 | [[Tradeshow and Submission]] | Visitor interaction, pitch draft, poster plan and remaining submission items |
 
 ## Prototype and source
