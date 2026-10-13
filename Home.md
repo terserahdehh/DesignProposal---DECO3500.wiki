@@ -20,9 +20,9 @@ PulseBand is our DECO3500 Social & Mobile Computing concert wearable proof of co
 ## Prototype and source
 
 - [Physical-band companion page](https://pulseband-steel.vercel.app/phone): configure saved messages and share each wearer's phone location to their own band.
-- [Prototype source](../tree/main/prototype) and [repository README](../blob/main/README.md): web simulator and separate browser/Bluetooth panels, with startup instructions.
-- [Hardware guide](../blob/main/hardware/README.md), [quick start](../blob/main/hardware/QUICK_START.md) and [latest physical audit](../blob/main/hardware/AUDIT-2026-10-12.md).
-- [Research index](../blob/main/research-findings/README.md).
+- [Prototype source](https://github.com/terserahdehh/DesignProposal---DECO3500/tree/main/prototype) and [repository README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md): web simulator and separate browser/Bluetooth panels, with startup instructions.
+- [Hardware guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/README.md), [quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) and [latest physical audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md).
+- [Research index](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/README.md).
 - **Poster and promotional artefacts:** final files and links still need to be added; see [[Tradeshow and Submission]].
 
 ## Current scope
