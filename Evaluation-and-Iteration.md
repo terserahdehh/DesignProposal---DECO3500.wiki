@@ -8,13 +8,17 @@ User evaluation and engineering verification answer different questions. A relia
 | --- | --- | --- | --- |
 | Nayaka's early concept feedback | [Usability Test 01](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Relevance, appeal and unclear light metaphor | Narrated phone representation; two apparent respondents; uncertain speaker attribution; no independent task test |
 | Amy's proxy walkthrough | [Evaluation_Amy.docx](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Expected interaction, recipient ambiguity, coordination, privacy and perceived navigation risk | Two proxy users; screens explained in sequence; not functional hardware evaluation |
-| Later friend-finding/proximity testing | [Supplied video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4), [poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) and [website](https://deco-3500-website-promo.vercel.app/#testing) | Website reports five participants; qualitative feedback on direction, brightness and redundant indicators | Edited material; complete method, session date, prototype version and individual task results not supplied |
+| Later friend-finding/proximity testing | [Transcript PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf), [supplied video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4), [poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) and [website](https://deco-3500-website-promo.vercel.app/#testing) | Post-test transcript identifies Participants 1–5; qualitative feedback on direction, brightness and redundant indicators | Post-test discussion and edited video; full task protocol, session date, prototype version and individual task results not supplied |
 | Software and production-export checks | [12 October audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md) | Implementation and regression behavior under stated test conditions | Browser hardware/location responses in the software run were doubles |
 | Physical pair follow-up | Same audit and [hardware guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/README.md) | ESP-NOW messages, persistence, acknowledgement, touch and generated display behavior | Location checks used labelled demo coordinates; not crowded-venue or outdoor two-phone GPS validation |
 
 Amy's source describes P1 as a regular concertgoer familiar with smartwatches and P2 as an occasional attendee with less compass experience. The purpose was to explore interpretation, not to establish representative usability scores. No task-completion percentages or averages are invented here.
 
 ## Later testing — direction, proximity and simplicity
+
+**[Read the Usability Testing Transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages
+
+The transcript records a post-test group discussion with speakers labelled **Participants 1–5**. It documents the participants’ feedback and the interviewer’s follow-up questions about direction, light brightness and proximity dots.
 
 The materials supplied on 19 October 2026 provide a later evidence set than the early narrated concept and proxy walkthroughs. The [promotional website](https://deco-3500-website-promo.vercel.app/#testing) reports **five participants** testing friend-finding and proximity interactions. The [edited video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [A2 poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) are now stored in the repository.
 
@@ -24,7 +28,7 @@ The materials supplied on 19 October 2026 provide a later evidence set than the 
 | Brightness changes were hard to notice. | Make proximity feedback more noticeable; faster blinking when closer was suggested. |
 | The four proximity dots were unclear and redundant. | Remove unnecessary indicators and simplify the display. |
 
-These are qualitative findings and reported design directions, rather than measured success rates or proof that each change is implemented in current firmware. The supplied material does not establish a full session method, testing date, independent task records, outdoor two-phone GPS validation or reliable crowded-venue positioning. See the [sourced testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) for the evidence boundaries.
+These are qualitative findings and reported design directions, rather than measured success rates or proof that each change is implemented in current firmware. The transcript provides the post-test discussion; the full task protocol, testing date, independent task records, outdoor two-phone GPS validation and crowded-venue positioning checks are not documented in these materials. See the [sourced testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) for the evidence boundaries.
 
 ## Consolidated findings and iteration
 
@@ -55,7 +59,7 @@ The audit identifies reports and screenshots in ignored local hardware/artifacts
 
 ## Proposed next meaningful user evaluation
 
-**Status: proposed follow-up beyond the supplied edited friend-finding video.** Recruit two attendees or relevant proxies outside the team and test their interaction together. Obtain consent, explain prototype scope and let them withdraw. Start with a quiet setting; add contextual noise only at a comfortable, participant-agreed level. Use safe stationary or unobstructed movement tasks.
+**Status: proposed follow-up beyond the supplied friend-finding video and post-test transcript.** Recruit two attendees or relevant proxies outside the team and test their interaction together. Obtain consent, explain prototype scope and let them withdraw. Start with a quiet setting; add contextual noise only at a comfortable, participant-agreed level. Use safe stationary or unobstructed movement tasks.
 
 | Task | Observe and record |
 | --- | --- |
