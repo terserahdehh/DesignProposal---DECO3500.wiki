@@ -10,6 +10,7 @@
 
 - [[Design Process Overview]]
 - [[Research and Insights]]
+- [Interview transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)
 - [[Experience Requirements]]
 - [[Evaluation and Iteration]]
 - [[Ethical Considerations]]

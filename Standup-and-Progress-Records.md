@@ -1,5 +1,13 @@
 [[Home]] · [[Design Process Overview]] · [[Evaluation and Iteration]] · [[Tradeshow and Submission]]
 
+## Interview collection update — 19 October 2026
+
+**Record type:** documentation update from the supplied combined interview document, not a meeting record.
+
+- All four interviews are now in one [23-page Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf).
+- The individual interview documents, separate transcript and separate analysis file have been replaced by the combined PDF.
+- README and wiki source links now use the combined document, including Serafina's Interview 3. Usability evaluations and promotional materials remain available.
+
 ## Materials update — 19 October 2026
 
 **Record type:** documentation update from the supplied final artefacts, not a meeting record.
@@ -39,9 +47,9 @@ See the [commit history](https://github.com/terserahdehh/DesignProposal---DECO35
 
 | Team member | Verified evidence | Further role details to confirm |
 | --- | --- | --- |
-| Amy Nguyen | Two attributed interview documents; Amy's proxy evaluation | Design, coding, poster and exhibit responsibilities |
-| Andhika Nayaka | Attributed research pack, analysis and early feedback; implementation/audit commits in repository history | Collaborative role division and evaluation facilitation |
-| Serafina Nala | terserahdehh repository contributor | Specific design, research, implementation and exhibit tasks |
+| Amy | Interviews 1 and 2 in the combined PDF; Amy's proxy evaluation | Design, coding, poster and exhibit responsibilities |
+| Andhika Nayaka | Interview 4 in the combined PDF, research synthesis and early feedback; implementation/audit commits in repository history | Collaborative role division and evaluation facilitation |
+| Serafina Nala | Interview 3 in the combined PDF; terserahdehh repository contributor | Specific design, research, implementation and exhibit tasks |
 | Syifa Ananda | syifa-ananda contributor; App.js history attributes ESP32 integration commit | Specific hardware, design and testing responsibilities |
 
 Commit authorship is partial evidence of contribution; pair work, ideation and evaluation can occur without a commit. The team should confirm this table before using it as the final “who did what” record.

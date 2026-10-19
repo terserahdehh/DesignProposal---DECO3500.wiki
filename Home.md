@@ -33,6 +33,12 @@ Loud music makes conversation difficult. Moving crowds separate friends. Weak re
 
 All four supplied files are stored in the repository's [promotional-materials folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md). The [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) also displays the poster, both brochure pages and video thumbnails.
 
+## Research interviews
+
+**[Read all interview transcripts (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)** · 4 interviews · 23 pages
+
+The combined document contains Interviews 1 and 2 conducted by Amy, Interview 3 by Serafina and Interview 4 by Nayaka. [[Research and Insights]] connects these accounts to the design findings.
+
 ## Design journey
 
 | Page | What you will find |

@@ -64,7 +64,7 @@ Band presets are stored in flash; companion lists persist separately per owner i
 
 ## Research and public documentation
 
-The source interviews include consent to recording and university-project use, but that does not by itself establish consent to identifiable public publication. This wiki uses participant codes and summarises findings. Original Word files contain names and other personal details and must be reviewed before the repository is made public. Recordings, precise test locations, private credentials and raw Bluetooth/session logs should not be included in public artefacts.
+The source interviews include consent to recording and university-project use, but that does not by itself establish consent to identifiable public publication. This wiki uses participant codes and summarises findings. The [combined interview PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf) and retained evaluation document contain participant details and must be reviewed before the repository is made public. Recordings, precise test locations, private credentials and raw Bluetooth/session logs should not be included in public artefacts.
 
 For further evaluation, explain purpose, procedures, recording, data access and withdrawal before obtaining consent. Use a safe setting, comfortable sound levels and voluntary sharing. A participant should be able to decline location or SOS tasks without penalty. Store raw notes within the agreed access scope; publish de-identified results and clearly state limitations. Avoid portraying one person's sensory preferences as representative of a whole community.
 

@@ -8,9 +8,11 @@ This is a **current requirements baseline compiled on 13 October 2026**. It trac
 
 ## Evidence to requirements
 
+All interview references use the [combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf), containing Interviews 1–4. Interview sources were consolidated on 19 October 2026; the original requirements baseline remains dated above.
+
 | ID | Experience requirement | Evidence | Current status | Acceptance check |
 | --- | --- | --- | --- | --- |
-| R1 | Send a small set of essential messages without typing on the wrist | Amy A1/A2; Nayaka interview | Physical presets and confirmation flow implemented; web simulation also available | New user selects and sends a prepared message unassisted |
+| R1 | Send a small set of essential messages without typing on the wrist | Interviews 1, 2 and 4 | Physical presets and confirmation flow implemented; web simulation also available | New user selects and sends a prepared message unassisted |
 | R2 | Prepare and personalise messages before the event | Interviews; both early evaluations | /phone supports up to 8 presets, each 40 printable ASCII characters; manual acknowledged sync and flash persistence | Edit on companion page, sync, disconnect, restart band and verify menu content |
 | R3 | Make sender and recipient clear | Amy evaluation, finding 4 | Physical confirmation names the paired recipient; incoming popup names sender and uses colour | Both users correctly identify who sent and who receives the message |
 | R4 | Distinguish device receipt, unconfirmed delivery and human acknowledgement | Amy evaluation, findings 2–4 | ESP-NOW and WebRTC application acknowledgements; no wearer-read receipt or structured reply flow | Recipient offline produces honest feedback; users understand “Received by band” |
@@ -18,7 +20,7 @@ This is a **current requirements baseline compiled on 13 October 2026**. It trac
 | R6 | Stop displaying confident guidance when location/status is unusable | Amy finding 7; hardware constraints | Freshness and overlapping-fix checks; direction suppressed when stale/uncertain/offline | Expire a fix or disconnect peer; users notice guidance is unavailable |
 | R7 | Support voluntary, temporary sharing and reciprocal reconnection | Interviews; Amy findings 5 and 10 | /phone explicit start/stop; fixes expire; per-search consent, privacy mode and waiting replies pending | Users start and stop sharing; later prototype tests refusal, waiting and cancellation |
 | R8 | Keep normal interactions brief and easy to recover from | Interviews; early evaluation | Back/OK/Next; cancel and dismiss paths implemented | Unassisted users cancel a message and return from finding without assistance |
-| R9 | Use visual information and optional, controllable tactile feedback | Nayaka interview; Amy A1/A2 | Web haptics on/off and reduced-motion handling; physical vibration absent | Text and labels remain understandable without colour or vibration; later haptic intensity tested |
+| R9 | Use visual information and optional, controllable tactile feedback | Interviews 1, 2 and 4 | Web haptics on/off and reduced-motion handling; physical vibration absent | Text and labels remain understandable without colour or vibration; later haptic intensity tested |
 | R10 | Support real interaction between at least two people | Social concept; assignment brief | Two fixed physical peers and separate two-browser WebRTC messaging; four-person simulator | Two participants alternate sender/recipient roles; report exact transport used |
 | R11 | Explain connectivity honestly | Reception findings; early evaluation | ESP-NOW for bands; BLE for phone configuration; WebRTC for browsers | Users distinguish band radio range from internet availability and recover after disconnection |
 | R12 | Prevent accidental SOS and explain its destination | Amy finding 9 | Three separate OK confirmations and cancellation; peer alert only | Cancel without sending, then intentionally send; recipient identifies peer alert scope |
