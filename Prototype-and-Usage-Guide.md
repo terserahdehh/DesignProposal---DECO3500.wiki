@@ -1,5 +1,11 @@
 [[Home]] · [[Experience Requirements]] · [[Evaluation and Iteration]]
 
+## Open the experience
+
+[Promotional website](https://deco-3500-website-promo.vercel.app/) · [Interactive web prototype](https://pulseband-steel.vercel.app/) · [Physical-band companion](https://pulseband-steel.vercel.app/phone) · [Videos, poster and brochure](Promotional-Materials)
+
+The [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) provides the visual overview. The original detailed setup and Vercel deployment instructions are preserved in the [development guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/DEVELOPMENT.md).
+
 ## Choose the demonstration
 
 | Version | Real interaction | Simulation and limits |
@@ -72,6 +78,10 @@ hardware/.venv/bin/python hardware/bridge.py --allow-origin https://pulseband-st
 Run only the bridge command appropriate to the current page. Vercel hosts the frontend; it does not run the USB bridge or access USB devices. On a phone, localhost refers to the phone itself. See the [hardware quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) for supported setup and recovery.
 
 Use **Load from band** to import its saved list. If it differs from the browser list or there is an unfinished draft, the replacement dialog lets you keep or replace browser messages. Add, edit, delete and preview locally; then press **Sync**. Saving in the browser alone does not update firmware. Successful sync is reported after the selected band's acknowledgement. Presets survive restart. The limit is **8 messages × 40 printable ASCII characters**; emoji are unsupported.
+
+### Text and image editor scope
+
+The companion now supports **Add text** and **Add image**, with image selection, black-and-white preview, captions, replacement and deletion in this browser. The installed watches remain text-only. **Sync text only** transfers the text entries while keeping images in the browser; **Clear text list** explicitly empties the band's text list if only images remain. Images do not transfer to the installed firmware. See the [hardware quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md).
 
 ## Find Direction and location control
 

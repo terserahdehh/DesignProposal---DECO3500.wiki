@@ -1,40 +1,65 @@
+<p align="center">
+  <img src="https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/promotional-materials/images/pulseband-banner.svg" alt="PulseBand — Stay connected. Feel the moment. Team 16, DECO3500, 2026." width="100%">
+</p>
+
 # PulseBand
 
-**Find your people. Send a signal. Stay together.**
+**Your people. Always within reach.** A social wearable concept that helps friends communicate, reconnect and stay aware of each other at concerts and music festivals, without constantly checking their phones.
 
-PulseBand is our DECO3500 Social & Mobile Computing concert wearable proof of concept. It explores how friends can exchange brief messages and reconnect in a loud, crowded venue while reducing repeated phone handling. The core experience is a small wrist display with Back, OK and Next controls, colour cues and a separate SOS control.
+**[Explore the promotional website ↗](https://deco-3500-website-promo.vercel.app/)** · [Try the web prototype](https://pulseband-steel.vercel.app/) · [Physical-band companion](https://pulseband-steel.vercel.app/phone) · [Repository README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md)
 
-## Start here
+<p align="center">
+  <img src="https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/promotional-materials/images/pulseband-pair.png" alt="PulseBand pair visual from the promotional website, showing Nayaka and Syifa connected" width="620">
+</p>
 
-| Page | What it explains |
+## Built for the moments when staying connected gets hard
+
+Loud music makes conversation difficult. Moving crowds separate friends. Weak reception delays messages. PulseBand focuses on brief wrist interactions that help people communicate and return attention to the performance.
+
+| Find Friend | Quick Signals | SOS |
+| --- | --- | --- |
+| Directional and proximity cues for reconnection | Prepared updates such as Toilet, Taking a Break, Going Home and I'm Safe | A deliberate urgent alert to a connected friend |
+
+**Select → Follow → Get closer → Reconnect.** Prepare messages on the companion page before the event.
+
+## Watch, read and explore
+
+| Promotional video · 0:59 | Usability testing · 1:15 |
 | --- | --- |
-| [[Design Process Overview]] | The opportunity, evidence, evolution, design decisions and contributions |
-| [[Research and Insights]] | Interview and evaluation synthesis with links to source evidence |
-| [[Experience Requirements]] | How findings become requirements and what remains to be demonstrated |
-| [[Prototype and Usage Guide]] | Code structure, setup, multi-user use and real versus simulated functions |
-| [[Evaluation and Iteration]] | Findings, resulting changes, technical checks and the next user evaluation |
-| [[Ethical Considerations]] | Ethical Disclaimer analysis of autonomy, location, inclusion, safety and research data |
-| [[Standup and Progress Records]] | A current evidence-based snapshot and a format for actual meeting records |
-| [[Tradeshow and Submission]] | Visitor interaction, pitch draft, poster plan and remaining submission items |
+| [![PulseBand promotional video preview](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/promotional-materials/previews/promo-video.jpg)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4) | [![PulseBand usability-testing video preview](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/promotional-materials/previews/usability-video.jpg)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) |
+| [Watch on the website](https://deco-3500-website-promo.vercel.app/#videos) · [Open MP4 on GitHub](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4) | [Watch on the website](https://deco-3500-website-promo.vercel.app/#testing) · [Open MP4 on GitHub](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) |
 
-## Prototype and source
+**[Read the A2 poster PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf)** · **[Read the brochure PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf)** · [See every preview and download](Promotional-Materials)
 
-- [Physical-band companion page](https://pulseband-steel.vercel.app/phone): configure saved messages and share each wearer's phone location to their own band.
-- [Prototype source](https://github.com/terserahdehh/DesignProposal---DECO3500/tree/main/prototype) and [repository README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md): web simulator and separate browser/Bluetooth panels, with startup instructions.
-- [Hardware guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/README.md), [quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) and [latest physical audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md).
-- [Research index](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/README.md).
-- **Poster and promotional artefacts:** final files and links still need to be added; see [[Tradeshow and Submission]].
+All four supplied files are stored in the repository's [promotional-materials folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md). The [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) also displays the poster, both brochure pages and video thumbnails.
 
-## Current scope
+## Design journey
 
-The original web wearable supports interactive navigation and simulated group messages, proximity and direction. Its WebRTC panel exchanges real signals between one pair of browsers; its BLE panel connects to one compatible physical peripheral. These panels are separate from the simulator controls.
+| Page | What you will find |
+| --- | --- |
+| [[Design Process Overview]] | Opportunity, evidence, evolution, design decisions and contributions |
+| [[Research and Insights]] | Interview and evaluation synthesis with source evidence |
+| [[Experience Requirements]] | Research translated into requirements and priorities |
+| [[Prototype and Usage Guide]] | Setup, multi-user demonstrations and implemented scope |
+| [[Evaluation and Iteration]] | Five-participant testing summary, earlier evaluations and engineering checks |
+| [[Promotional Materials]] | Website, videos, poster, brochure and previews |
+| [[Ethical Considerations]] | Location, consent, inclusion, safety and research data |
+| [[Standup and Progress Records]] | Dated evidence snapshots and genuine meeting records |
+| [[Tradeshow and Submission]] | Visitor interaction, pitch and submission preparation |
 
-The physical prototype consists of two configured ESP32 bands, **Nayaka and Syifa**, communicating directly over encrypted ESP-NOW. Custom presets persist on the bands; messages appear as incoming popups with sender colours. Direction is an approximate **bearing from north** calculated from two fresh phone locations. The hardware has no GPS, magnetometer or attached vibration motor. It does not calculate a safe route or correct the arrow for wrist orientation.
+## Prototype scope
 
-## Evidence and submission status
+The physical proof of concept connects two configured ESP32 bands, **Nayaka and Syifa**, for direct messages, saved presets and incoming popups. Physical direction is an approximate north-referenced bearing from two independently shared phone locations. The bands have no GPS, magnetometer or attached vibration motor. The original web simulator's group delivery, proximity and direction are simulated; its separate WebRTC and Bluetooth panels demonstrate real transports.
 
-This wiki was assembled on **13 October 2026** from the code and documentation available on the main branch, including the 12 October hardware audit and 13 October location-recovery changes. User research findings are separated from engineering verification. Recommendations are labelled where the current code does not implement them.
+The current physical SOS uses **three separate OK confirmations** and sends to the paired friend. See [[Prototype and Usage Guide]] for the behaviour of each version and [the hardware quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) for the physical setup.
 
-The two assessed PDF sections are [[Design Process Overview]] and [[Ethical Considerations]]. The final PDF must be named **TeamName_3DesignPrototype.pdf**, with the team's actual name substituted. The assignment requires an A2 portrait poster, an interactive multi-user Week 12 exhibit, and the repository URL plus PDF by **3pm Monday, Week 13**.
+## Team 16
 
-**Completion gaps:** attach the final poster and images, verify the contribution breakdown, enter genuine dated meeting records, complete an unassisted physical user evaluation and an outdoor two-phone location check, and export the final PDF. The repository is currently private; the brief requires a public repository and staff-accessible wiki. Review participant data and credentials before the team changes visibility.
+**DECO3500 · Social & Mobile Computing · The University of Queensland · 2026**
+
+- Andhika Nayaka Arya Wibowo
+- Serafina Nala Putri Setiawan
+- Syifa Ananda Widyati
+- Nguyen Minh Thao Vy
+
+*Updated 19 October 2026 with the supplied promotional materials. Assessment preparation and remaining evidence tasks are tracked in [[Tradeshow and Submission]].*

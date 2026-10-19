@@ -1,5 +1,11 @@
 [[Home]] · [[Design Process Overview]] · [[Prototype and Usage Guide]] · [[Evaluation and Iteration]]
 
+## Published exhibit materials
+
+**[Promotional website](https://deco-3500-website-promo.vercel.app/)** · [Promotional video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4) · [Usability-testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) · [A2 poster PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) · [Brochure PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf)
+
+All materials are linked from the [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) and displayed in [[Promotional Materials]]. Added 19 October 2026.
+
 ## Exhibit goal
 
 Let visitors experience the social interaction: one person sends a brief intention, another interprets it, and both decide how to reconnect. Every team member should be able to run the interaction and explain its purpose, research basis and limitations. The exhibit is a demonstration visitors can use, not only a narrated presentation.
@@ -34,7 +40,7 @@ Friend guidance uses fresh locations shared separately from each wearer's phone.
 
 Our evaluations showed that information alone is not enough: friends still need to agree who moves and who waits. Consent, clearer responses and testing with two moving phone users are important next steps. PulseBand demonstrates how a small wearable can support brief communication while making its limits visible. What did you think the message asked you to do?
 
-## A2 portrait poster plan
+## A2 portrait poster
 
 **Required size:** 420 mm × 594 mm, portrait, close-read conference style.
 
@@ -51,7 +57,7 @@ Our evaluations showed that information alone is not enough: friends still need 
 
 Use actual screenshots and photos. Do not present a rendered concept image as a physical-device photo. See [[Design Process Overview]] for the earlier concept image and [[Evaluation and Iteration]] for the findings table.
 
-**Final poster:** not attached in the reviewed repository. Add its PDF/image and direct link here and near the top of Home and Design Process Overview. Optional video/brochure artefacts are also pending; include them only if produced.
+**Final poster:** [the supplied A2 PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) is now attached. The one-page portrait file is approximately 420 × 594 mm. The [brochure](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf), [promotional video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4), [usability-testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [promotional website](https://deco-3500-website-promo.vercel.app/) are also linked from Home and the main README. See [[Promotional Materials]] for previews.
 
 ## Submission completion checklist
 
@@ -60,12 +66,12 @@ Use actual screenshots and photos. Do not present a rendered concept image as a 
 - [x] Research synthesis, requirements, prototype scope/usage and evaluation synthesis.
 - [x] Current evidence-based progress snapshot; a template for genuine meeting records.
 - [ ] Add actual dated internal stand-up records and the verified Week 9 record.
-- [ ] Complete and attach meaningful unassisted physical user evaluation results and resulting iteration.
+- [ ] Add full method, prototype/version, task outcomes and iteration status for the supplied five-participant testing evidence; see [the summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md).
 - [ ] Check outdoor direction with two independent phones, or disclose the unverified scope at exhibit.
-- [ ] Attach final A2 portrait poster and produced promotional materials.
+- [x] Attach final A2 portrait poster and produced promotional materials.
 - [ ] Attach current de-identified screenshots/photos and publish appropriate local verification evidence.
 - [ ] Confirm “who did what” and the team's actual name.
-- [ ] Link wiki, poster, promotional files and prototype from the root README.
+- [x] Link wiki, poster, promotional files and prototype from the root README.
 - [ ] Keep tasks/issues in GitHub Projects.
 - [ ] Review research data and credentials, then arrange public repository and staff-accessible wiki as required by the brief.
 - [ ] Export Design Process Overview + Ethical Considerations into **TeamName_3DesignPrototype.pdf**.

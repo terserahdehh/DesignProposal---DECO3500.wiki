@@ -1,6 +1,15 @@
 [[Home]] · [[Design Process Overview]] · [[Evaluation and Iteration]] · [[Tradeshow and Submission]]
 
-## Current progress snapshot — 13 October 2026
+## Materials update — 19 October 2026
+
+**Record type:** documentation update from the supplied final artefacts, not a meeting record.
+
+- The [promotional website](https://deco-3500-website-promo.vercel.app/), promotional video, usability-testing video, A2 poster and brochure are now linked from the [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) and [[Promotional Materials]].
+- The supplied original videos and PDFs are stored in [promotional-materials/](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md), with image previews for browsing.
+- The [testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) records the website's five-participant claim and the reported direction/proximity findings, while identifying missing session details.
+- The wiki has a refreshed Home, navigation sidebar and updated final-material links. Previous evidence and genuine-record requirements remain available below.
+
+## Historical progress snapshot — 13 October 2026
 
 **Record type:** documentation snapshot assembled from the repository, not minutes of a team meeting or a retrospective Week 9 attendance record. Add actual meeting dates, attendees, discussions and decisions below when verified.
 

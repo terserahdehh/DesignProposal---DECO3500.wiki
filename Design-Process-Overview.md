@@ -1,6 +1,6 @@
 [Wiki home](Home) · [[Research and Insights]] · [[Evaluation and Iteration]] · [[Ethical Considerations]]
 
-**Prototype:** [physical-band setup](https://pulseband-steel.vercel.app/phone), [web source and run instructions](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md). **Poster and promotional materials:** see [[Tradeshow and Submission]]; the final poster file is pending.
+**Prototype:** [physical-band setup](https://pulseband-steel.vercel.app/phone), [interactive web prototype](https://pulseband-steel.vercel.app/), [development guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/DEVELOPMENT.md). **Final materials:** [A2 poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf), [brochure](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf), [both videos and the website](Promotional-Materials).
 
 ## Opportunity and intended experience
 
@@ -40,6 +40,12 @@ The hardware has no GPS or magnetometer. Physical friend guidance therefore uses
 
 Current checks suppress guidance for expired, overlapping or otherwise unusable locations. The October audit records fixes for stale direction, repeated message popups, connection handling and unwanted touchscreen actions. Subsequent physical checks confirmed quiet expiry and finger response on both boards. This development illustrates how prototype constraints influence the experience: uncertainty and disconnection must be visible, rather than concealed behind a confident arrow.
 
+## Later friend-finding testing
+
+The supplied final materials, added on 19 October 2026, include a [usability-testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4). The [promotional website](https://deco-3500-website-promo.vercel.app/#testing) reports five participants testing friend-finding and proximity interactions. The website and poster report useful directional cues alongside inconsistent sideways movement, subtle brightness changes and unclear four-dot indicators. The resulting design directions are more consistent direction, stronger proximity feedback and less visual clutter.
+
+These are qualitative findings and reported refinement directions. They do not establish which changes are present in a particular firmware build or reliable GPS positioning in a crowd. [[Evaluation and Iteration]] and the [testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) link the evidence and identify the missing method/version context.
+
 ## Evaluation and critical reflection
 
 Amy's walkthrough found that sending status information does not by itself coordinate a group. “Taking a break” leaves friends to decide whether to wait, follow or continue. Participants wanted acknowledgements, consent and reciprocal Find Friend responses. Current transport acknowledgements establish receipt by the application or band, not understanding by the wearer. Consent requests, agreed movement/waiting roles and structured one-tap replies remain design opportunities.
@@ -52,7 +58,7 @@ Engineering tests and physical protocol checks support feasibility, but do not e
 
 Repository evidence attributes Amy's two interviews and scenario evaluation to Amy, and Nayaka's interview analysis and early usability documentation to Nayaka. The commit history records software, hardware and documentation work across Nayaka, Syifa, Nala and Amy; [App.js history](https://github.com/terserahdehh/DesignProposal---DECO3500/commits/main/prototype/App.js) includes Syifa's ESP32 integration commit. These records are not a complete account of collaborative work. The team should confirm design, implementation, evaluation and exhibit roles before final submission.
 
-The final exhibit will let two visitors send and interpret messages, with direction demonstrated only under disclosed location conditions. Final poster links, current screenshots, genuine stand-up records and the PDF export still need to be attached. Ethical responsibilities and outstanding consent controls are documented in [[Ethical Considerations]].
+The final exhibit will let two visitors send and interpret messages, with direction demonstrated only under disclosed location conditions. The final poster, brochure, both videos and promotional website are now attached in [[Promotional Materials]] and the main README. Genuine stand-up records, complete evaluation context, selected implementation screenshots and the assessed PDF export still need to be completed. Ethical responsibilities and outstanding consent controls are documented in [[Ethical Considerations]].
 
 ## Evidence and references
 
@@ -61,4 +67,4 @@ The final exhibit will let two visitors send and interpret messages, with direct
 - [Hardware audit, 12 October 2026](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md) and [hardware source](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/src/main.cpp).
 - Turchet, L., West, T. J., & Wanderley, M. M. *Touching the audience: musical haptic wearables for augmented and participatory live music performances*. DOI: [10.1007/s00779-020-01395-2](https://doi.org/10.1007/s00779-020-01395-2). The [authors' laboratory summary](https://www.idmil.org/publication/touching-the-audience-musical-haptic-wearables-for-augmented-and-participatory-live-music-performances/) reports varying appreciation of vibration and a need for personalisation; this supports treating haptics as optional, not proof of PulseBand's usability.
 
-*Compiled from current repository evidence on 13 October 2026. This overview should be updated after the next user evaluation and tradeshow.*
+*Initial synthesis: 13 October 2026. Updated 19 October 2026 with the supplied final materials and later friend-finding testing summary. This overview should be updated with full session records and tradeshow outcomes when available.*
