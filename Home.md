@@ -39,6 +39,10 @@ All four supplied files are stored in the repository's [promotional-materials fo
 
 The combined document contains Interviews 1 and 2 conducted by Amy, Interview 3 by Serafina and Interview 4 by Nayaka. [[Research and Insights]] connects these accounts to the design findings.
 
+### Google Forms survey evidence
+
+The [original survey screenshot](Research-and-Insights#google-forms-survey-evidence) is available in [[Research and Insights]]. It shows **27 responses**, with **48.1%** selecting locating or reuniting with friends and **29.6%** selecting communicating with friends as their greatest difficulty.
+
 ## Design journey
 
 | Page | What you will find |

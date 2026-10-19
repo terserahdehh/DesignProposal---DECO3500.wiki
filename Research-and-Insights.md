@@ -14,9 +14,18 @@ Participant labels P1–P4 below refer to Participants 1–4 in the combined PDF
 | [Interview 2 — Amy / P2](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=6), starts on PDF page 6 | Festival experiences, intentional separation and wearable preferences | Planned separation, unequal coordination work, phone handling and minimal wearable actions |
 | [Interview 3 — Serafina / P3](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=11), starts on PDF page 11 | Concert/festival experiences, reception, staying together and venue information | Agreed meeting spots, difficult communication without signal, and brief access to useful event information |
 | [Interview 4 — Nayaka / P4](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=18), starts on PDF page 18 | One concertgoer's experience, including individual hearing needs | Reception, crowding, simple signage and individual haptic preferences |
+| [Google Forms survey screenshot](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/images/google-forms-survey-evidence.png) | 27 responses to a question about the greatest difficulty at concerts/music festivals; visible written-response excerpts | 48.1% selected locating or reuniting with friends; 29.6% selected communicating with friends |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
 | [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two proxy users | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
 | [Nayaka research pack](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/README.md) | Linked netnography and literature | Contextual support and design principles; not a representative survey |
+
+## Google Forms survey evidence
+
+![Original Google Forms screenshot showing 27 responses: 48.1% selected locating or reuniting with friends, and 29.6% selected communicating with friends; visible written responses describe reception, noise and crowding](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/research-findings/team/images/google-forms-survey-evidence.png)
+
+The supplied screenshot shows **27 responses**. **48.1%** selected locating or reuniting with friends as their greatest difficulty, while **29.6%** selected communicating with friends. These findings support the focus on reconnection and quick signals.
+
+The visible written responses describe poor reception, difficulty contacting a separated friend, loud music and crowded venues. Only the two percentages explicitly labelled in the screenshot are reported here. The original screenshot is preserved unchanged in the repository.
 
 ## Consolidated findings
 
@@ -67,9 +76,9 @@ The research pack links online discussions about [finding friends without recept
 - This is a small qualitative sample and includes proxy users. It cannot represent all concerts, cultural contexts or accessibility needs.
 - Interview accounts are retrospective; they do not substitute for observation in the intended use environment.
 - The early test was narrated and Amy's evaluation was a mock-up walkthrough. Neither establishes unassisted physical task performance.
-- Survey findings are mentioned in the early transcript, but a survey dataset and analysis were not established in the reviewed evidence. No percentages or sample sizes are claimed here.
+- The supplied Google Forms screenshot establishes 27 responses and the two labelled percentages above. It shows only some written responses; the full response export, recruitment method and collection date were not supplied. This is contextual survey evidence rather than prototype task-performance data.
 - Further research should observe two-person coordination, message interpretation, consent and recovery when direction or communication fails.
 
 Use [[Experience Requirements]] to trace these findings into the design. Add de-identified contextual photos and a genuine affinity-map artefact if available; the theme summary above does not claim a team workshop took place.
 
-*Interview sources consolidated on 19 October 2026. PDF page numbers refer to the supplied combined document.*
+*Interview sources consolidated and the supplied survey screenshot added on 19 October 2026. PDF page numbers refer to the combined interview document.*
