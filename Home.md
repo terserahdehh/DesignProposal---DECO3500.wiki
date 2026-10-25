@@ -52,7 +52,6 @@ Of **27 respondents**, **13 (48.1%)** chose locating or reuniting with friends a
 | [[Design Process Overview]] | Opportunity, evidence, evolution, design decisions and contributions |
 | [[Research and Insights]] | Interview and evaluation synthesis with source evidence |
 | [[Experience Requirements]] | Research translated into requirements and priorities |
-| [[Prototype and Usage Guide]] | Setup, multi-user demonstrations and implemented scope |
 | [[Evaluation and Iteration]] | Five-participant testing summary, earlier evaluations and engineering checks |
 | [[Promotional Materials]] | Website, videos, poster, brochure and previews |
 | [[Ethical Considerations]] | Location, consent, inclusion, safety and research data |
@@ -62,7 +61,7 @@ Of **27 respondents**, **13 (48.1%)** chose locating or reuniting with friends a
 
 The physical proof of concept connects two ESP32 bands for direct messages, saved presets and incoming popups. Physical direction is an approximate north-referenced bearing from two independently shared phone locations. The bands have no GPS, magnetometer or attached vibration motor. The original web simulator's group delivery, proximity and direction are simulated; its separate WebRTC and Bluetooth panels demonstrate real transports.
 
-The current physical SOS uses **three separate OK confirmations** and sends to the paired friend. See [[Prototype and Usage Guide]] for the behaviour of each version and [the hardware quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) for the physical setup.
+The current physical SOS uses **three separate OK confirmations** and sends to the paired friend. See [the hardware quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) for the physical setup.
 
 ## Team 16
 

@@ -4,7 +4,6 @@
 
 - [[Home]]
 - [[Promotional Materials]]
-- [[Prototype and Usage Guide]]
 
 ### Design and evidence
 
