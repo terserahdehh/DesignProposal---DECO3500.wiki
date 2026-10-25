@@ -16,6 +16,14 @@ One participant suggested clear instructions or a short video showing how to use
 
 At this stage, friend-finding was still simulated. The discussion gave us feedback on the idea and design, rather than evidence of working location tracking.
 
+## Syifa's concept testing
+
+Syifa walked one participant through the early screens. They liked prepared messages and a simple menu, but needed an explanation of Back, Next and the friend colours. They wanted to know who was disconnected and who would receive a message.
+
+They also found “Taking a Break” unclear and suggested messages such as “Come join me” and “Coming”. For Find Friend, they expected the other person to be notified and able to refuse. They found the arrow clearer than the light, but initially assumed they could walk straight towards the friend. This showed why the display needs to explain that direction is not a walking route.
+
+The participant understood that SOS went to friends, but worried about accidental use or jokes. They suggested a cancellation period and clear information about who needed help. The session used the interface concept, not working tracking hardware.
+
 ## Find Friend testing
 
 The later testing involved five participants and focused on direction and proximity feedback.
@@ -52,6 +60,7 @@ These checks helped us get the prototype working. They do not tell us how reliab
 
 ## Supporting material
 
+- [Syifa's concept testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/syifa/usability-test-01.md)
 - [Serafina's concept testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/serafina/usability-test-01.md)
 - [Early concept feedback](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md)
 - [Scenario walkthrough](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx)

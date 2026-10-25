@@ -33,4 +33,4 @@ This is how we divided the work. Some tasks overlapped, and we helped each other
 | Amy | Interviews 1 and 2, interview analysis, online research and secondary research; scenario evaluation; brochure; video creation. After Week 9, Amy focused on the video. |
 | Andhika Nayaka | Interview 4, interview analysis, online research, secondary research and early feedback; main responsibility for hardware, coding, technical integration and deployment. |
 | Serafina | Interview 3, interview analysis, online research, secondary research and early concept user testing; assistance with hardware and coding; promotional website and poster with Syifa; video editing. |
-| Syifa Ananda | Interview 5, interview analysis, online research and secondary research; assistance with hardware and coding; promotional website and poster with Serafina. |
+| Syifa Ananda | Interview 5, interview analysis, online research, secondary research and an early concept walkthrough; assistance with hardware and coding; promotional website and poster with Serafina. |
