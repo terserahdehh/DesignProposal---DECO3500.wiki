@@ -36,7 +36,9 @@ The participant understood that SOS went to friends, but worried about accidenta
 
 The feedback supported keeping the watch simple, with a short menu and prepared messages that users could customise before the event. It also showed that the buttons, friend colours and lights needed a clear introduction, such as a short how-to video.
 
-Messages needed to explain what the sender wanted, who would receive them and whether they had arrived. Finding a friend also involved agreeing who would move or wait, and giving the other person a choice about being found. Participants wanted the arrow explained as a direction rather than a walking route, and SOS to be clear and easy to cancel. Simple replies and permission for each Find Friend request remained ideas for further development.
+Participants wanted to see who they were messaging and get a confirmation after sending. They also wanted messages to be more specific. For example, “Taking a break” could mean wanting time alone or asking a friend to join them.
+
+For Find Friend, participants wanted to know when someone was looking for them and be able to say no. They also wanted the display to make clear that the arrow does not show a walking route. For SOS, they wanted clear confirmation and a way to cancel a mistake. We have not added dedicated reply buttons or permission for each Find Friend request to the current prototype.
 
 ## Physical prototype testing
 
