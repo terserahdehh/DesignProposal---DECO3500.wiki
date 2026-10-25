@@ -1,63 +1,67 @@
-[[Home]]
+# Design Process Overview
 
-## Our starting point
+**PulseBand · Team 16 · DECO3500**
 
-We started PulseBand with a familiar problem: losing track of friends at a concert or festival. Someone leaves to buy water, take a break or watch another performer, and finding each other becomes difficult. Calls are hard to hear and messages can arrive after someone has moved. We wanted a wearable that could help without keeping people on their phones.
+**Explore the outcome:** [A2 poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) · [Brochure and videos](https://github.com/terserahdehh/DesignProposal---DECO3500/tree/main/promotional-materials) · [Promotional website](https://deco-3500-website-promo.vercel.app/).
 
-Our research question was: **How might technology help concert and festival attendees stay connected, communicate, and navigate crowded venues without distracting them from the live experience?** We focused on prepared messages and simple friend-finding cues.
+**Try the prototype:** [Wearable simulator](https://pulseband-steel.vercel.app/) · [Physical-band companion](https://pulseband-steel.vercel.app/phone) · [Setup and deployment](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/DEVELOPMENT.md). No account or login is required. For a physical demonstration, use the configured Nayaka–Syifa pair and [quick-start instructions](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md).
 
-## What the research told us
+## Opportunity and research
 
-Our survey received 27 responses. Thirteen people (48.1%) chose locating or reuniting with friends as their greatest difficulty, and eight (29.6%) chose communicating with friends. These were the two biggest problems, so they became our focus. Ten respondents wanted a friend's approximate direction or distance, and five wanted quick updates.
+PulseBand explores how friends can communicate changing plans and reconnect at concerts without repeatedly leaving the performance to check phones. We asked how social and mobile technology might support connection while respecting attention and the freedom to separate. Our outcome combines prepared wrist messages, approximate friend-finding and a deliberate peer SOS alert. The opportunity is shared awareness within an existing friendship, rather than continuous surveillance or replacing venue support.
 
-Written answers described poor reception, loud music and difficulty typing in crowds. Some people left the performance area to find a signal. Others avoided separating because they worried they would not find their friends again. This supported a wearable with quick messages and direction cues.
+We combined a 27-response survey, five interviews, online observations and secondary research. Thirteen survey respondents selected finding or reuniting with friends as their greatest difficulty (48.1%); eight selected communication (29.6%). Ten preferred approximate direction or distance, and five wanted quick updates. These descriptive results helped prioritise features; they do not establish population demand or prototype effectiveness (Team 16, 2026d).
 
-The five interviews added detail. Amy's two participants described delayed messages, finding landmarks and the work of organising a group. Serafina's participant used agreed meeting spots when reception failed. Nayaka's participant highlighted crowding, communication difficulties and individual preferences for vibration. Syifa's participant described separation during entry, delayed WhatsApp messages and difficulty hearing friends.
+Interview synthesis connected poor reception, inaudible calls, moving crowds and the effort of coordinating groups. Participants described landmarks and agreed meeting points as workarounds. One reported that a location message could become obsolete before arriving (Team 16, 2026c, pp. 2–3). Across sources, the important need was communicating intentions under changing conditions. Our convenience sample and retrospective accounts limit generalisation; online posts provide contextual examples rather than representative evidence.
 
-Together, these findings suggested that people needed an easier way to reconnect while still being free to do different things during an event. Vibration and memory-bookmarking were also explored, but did not become part of the physical prototype.
+## Translating evidence into interaction
 
-## Exploring the interface
+We narrowed the concept to Find Friend, quick messages and SOS. Prepared messages address inconvenient typing and loud environments; names and text accompany colour so meaning does not depend on memorising lights. Message composition moved to a larger companion screen, leaving brief selection and confirmation on the wrist. This trades preparation effort for reduced interaction during the performance. Earlier explorations of lyrics, memory bookmarking and vibration did not become physical features.
 
-Our early web prototype showed a watch interface with friend colours, prepared messages and Find Friend. Messaging, direction and distance were simulated. Nayaka, Amy, Serafina and Syifa each gathered feedback on this early version.
+The design uses Ellis et al.’s (1991) groupware perspective to distinguish communication, coordination and collaboration. A delivered message communicates information; deciding who waits coordinates action; successfully reuniting depends on both friends cooperating. PulseBand supports nearby interaction between separated people, with asynchronous updates that may be read later. Consequently, acknowledgement must mean device receipt, not attention or agreement. A direction cue supplies awareness but cannot negotiate a meeting plan.
 
-Participants liked quick messages, customisation and a familiar watch shape. However, some needed explanations of the buttons and lights. Serafina's testing highlighted a need for instructions or a short how-to video. Amy and Syifa's walkthroughs raised questions about recipients, replies, location permission and SOS. Participants also warned that an exact distance could make the arrow look more accurate than it was.
+![Early wearable concept](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/prototype/static/Initial%20Idea.png)
 
-This feedback supported keeping the menu short and using names, text and colour together. It also showed that messages needed enough context. “Taking a break” could mean wanting time alone or asking a friend to join.
+*Figure 1. Early concept artefact showing the breadth of exploration before the physical prototype focused on communication and reconnection.*
 
-The wristband suited the brief interactions we wanted: checking a cue or selecting a message without holding another object. In Serafina's testing, a participant preferred it to a necklace because they expected it to be less intrusive. We kept typing and message setup on the companion page, where there was more space. Visual messages also avoided depending on a call that could be drowned out by music. This was the reasoning behind the form and interaction, rather than proof that the device would be comfortable for everyone.
+## Prototyping and early evaluation
 
-![Earlier PulseBand concept](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/prototype/static/Initial%20Idea.png)
+The early browser prototype simulated messages, location and group connection. Nayaka, Amy, Serafina and Syifa collected concept feedback through demonstrations and scenario walkthroughs (Team 16, 2026a). Participants valued prepared messages and customisation but needed explanations of controls, colours and recipients. “Taking a break” was ambiguous: it could invite company or request privacy. Others wanted permission before being found and warned that exact-looking distances implied excessive accuracy.
 
-*Figure 1. An earlier concept showing the wearable idea before the physical prototype.*
+These findings supported a short menu, identifiable senders and recipients, editable messages and explicit delivery states. Three separate OK presses make SOS deliberate, with cancellation before sending. However, this adds effort under stress and has not been validated as an accessible emergency interaction. Dedicated replies and permission for each Find Friend request remain unimplemented. Turchet et al. (2021) informed our interest in personalised tactile feedback; their different musical-haptics context does not validate our communication design, and our boards have no vibration motor.
 
-## Moving to physical bands
+## From simulation to a physical pair
 
-At our Week 9 presentation, the tutor was concerned that Find Friend was still simulated despite being a main feature. We explained our plan to buy ESP32 round touch LCD boards and then focused on the hardware. Nayaka mainly handled coding and hardware, with Serafina and Syifa helping. Amy focused on the video at this stage.
+Our retrospective Week 9 record reports tutor concern that friend-finding remained simulated. We responded by prioritising two ESP32 touch-display bands. Bluetooth connects the companion page for configuration; ESP-NOW exchanges messages directly between the configured Nayaka–Syifa pair. Prepared text persists on each band. The web simulator separately demonstrates larger groups; that is not evidence of multi-band routing. The companion editor can store image presets, but the documented installed watches remain text-only.
 
-By Week 12, we had two physical ESP32 bands. They exchange messages directly using ESP-NOW, while Bluetooth connects the companion page to a band for setup. Users prepare messages on the companion page, save them to the band and select them on the watch. Incoming popups show who sent the message. SOS requires three OK presses and alerts the paired friend, not event staff.
+Location exposed a major trade-off. The boards have neither GPS nor a compass, so each wearer must supply an independent phone location. The display calculates approximate distance and a north-referenced bearing; it does not rotate with the wrist. Expired or insufficiently separated location fixes suppress direction. This makes uncertainty consequential in the interface, but cannot provide indoor positioning, a safe route or metre-level movement tracking. Direct messaging avoids mobile data dependence; usable guidance still depends on phone location quality.
 
-The bands have no built-in GPS or compass. Each wearer shares their own phone's location, which the bands use to estimate distance and direction from north. The arrow does not turn with the wrist. Its accuracy depends on the coordinates, and it disappears when the location is too old or uncertain. These limits shaped what we could demonstrate.
+![Current companion interface](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/docs/assets/companion-interface.png)
 
-## Testing the physical prototype
+*Figure 2. Companion interface captured from the production website on 25 October 2026, before connecting hardware. This shows message preparation and transport selection; it is not a live hardware or location test.*
 
-Five participants tried Find Friend using two physical ESP32 bands. They found the arrow useful, but noticed inconsistent direction when moving sideways. Brightness changes were hard to see, and the four proximity dots were confusing or went unnoticed.
+## Physical evaluation and learning
 
-The feedback pointed towards clearer direction, stronger proximity feedback and fewer indicators. One suggestion was faster blinking as friends got closer. These were suggested improvements, rather than confirmation that every change had been implemented.
+Five participants subsequently tried Find Friend using two physical bands (Team 16, 2026b). Their discussion identified useful direction cues, inconsistent guidance during sideways movement, subtle brightness changes and unclear proximity dots. The transcript supports these qualitative findings, but records no controlled task times, success rates or accuracy measurements. It cannot establish festival reliability. Participant labels belong to this session and are not assumed to match the interview sample.
 
-## What we learnt
+We therefore prioritised clearer directional meaning, stronger proximity feedback and fewer competing indicators. Faster blinking and removing dots are recorded as proposed refinements, not universally verified implementation. Engineering safeguards address stale locations and acknowledgement errors, while automated browser tests check interface and protocol behaviour; neither substitutes for user evaluation. The next study should compare cue interpretations with independent location sources, observe safe movement, and assess visibility, comfort, refusal and message ambiguity with more diverse attendees.
 
-The testing showed that a simple display still needs clear meaning. Participants needed to understand the lights, the controls and what a message asked them to do. Confirming that a message reached another band does not tell us whether the person read it or agreed on a plan.
+## Contributions and critical reflection
 
-Communication, coordination and cooperation helped us think about this difference. Sending information supports communication. Agreeing who waits or moves supports coordination. Finding each other requires both people to act on that plan. Dedicated replies and permission for each finding request are not implemented in the current prototype.
+All four members contributed research and synthesis. Amy (Nguyen Minh Thao Vy) conducted Interviews 1–2 and scenario evaluation, created the brochure and video, and revised content and poster. Serafina conducted Interview 3 and early testing, co-created the website and poster, edited video and assisted coding/hardware. Syifa conducted Interview 5 and an early walkthrough, co-created the website/poster and assisted coding/hardware. Nayaka conducted Interview 4 and early testing, and led coding, hardware integration and deployment. Coordination used WhatsApp and class discussions.
 
-The arrow also cannot account for barriers or a crowded path, so an agreed meeting point remains useful. Our testing has not established how reliably the system works at a concert, including location accuracy, radio range, comfort and visibility.
+Our central learning is that technical connection and social coordination are different achievements. A credible demonstration must expose uncertainty and leave room to decline. The dedicated Ethical Considerations page applies this lesson to privacy, accessibility, peer alerts and research publication. Remaining limitations and gaps in historical meeting evidence are documented rather than reconstructed as completed work.
 
-## Team contributions
+## References
 
-All four members contributed interview analysis, online research and secondary research. Amy conducted Interviews 1 and 2 and a scenario evaluation, created the brochure and video, revised content and edited poster. Serafina conducted Interview 3 and early user testing, created the website and poster with Syifa, and edited Amy's video. Syifa conducted Interview 5 and an early walkthrough, and helped with hardware and coding. Nayaka conducted Interview 4 and early concept testing, and mainly handled coding, hardware integration and deployment. Serafina also helped with hardware and coding. We coordinated through WhatsApp and discussions in class.
+Ellis, C. A., Gibbs, S. J., & Rein, G. (1991). Groupware: Some issues and experiences. *Communications of the ACM, 34*(1), 39–58. https://doi.org/10.1145/99977.99987
 
-## Evidence and references
+Team 16. (2026a). *Early prototype evaluations* [Research index]. https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/README.md
 
-- [Combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf): all five interviews, 26 pages; Amy (Interviews 1 and 2), Serafina (Interview 3), Nayaka (Interview 4), Syifa (Interview 5).
-- Early user testing: [Nayaka](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md), [Amy](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/evaluation.md), [Serafina](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/serafina/usability-test-01.md) and [Syifa](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/syifa/usability-test-01.md).
-- Turchet, L., West, T. J., & Wanderley, M. M. *Touching the audience: musical haptic wearables for augmented and participatory live music performances*. DOI: [10.1007/s00779-020-01395-2](https://doi.org/10.1007/s00779-020-01395-2). This research helped us consider optional vibration and individual preferences; our prototype does not include a physical vibration motor.
+Team 16. (2026b). *Friend-finding usability testing* [Transcript and summary]. https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md
+
+Team 16. (2026c). *Interview transcripts* [Five research interviews]. https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf
+
+Team 16. (2026d). *Survey results* [Aggregate data and synthesis]. https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/README.md#survey-results
+
+Turchet, L., West, T., & Wanderley, M. M. (2021). Touching the audience: Musical haptic wearables for augmented and participatory live music performances. *Personal and Ubiquitous Computing, 25*(4), 749–769. https://doi.org/10.1007/s00779-020-01395-2
