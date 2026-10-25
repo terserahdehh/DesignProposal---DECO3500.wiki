@@ -6,7 +6,7 @@ PulseBand helps friends communicate and reconnect during concerts and music fest
 
 **[Explore the promotional website ↗](https://deco-3500-website-promo.vercel.app/)** · [View the repository's media folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md) · [Return to the main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md)
 
-**Final assessment export:** [16_DesignPrototypeDocs.pdf](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf) · [[Submission and Checklist]]. This is separate from the poster and brochure PDFs linked below.
+**Final assessment export:** [16_DesignPrototypeDocs.pdf](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf). This is separate from the poster and brochure PDFs linked below.
 
 ## Promotional video
 

@@ -14,9 +14,9 @@
 
 ## Assessment submission
 
-**[Download the Team 16 submission PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf)** · [[Submission and Checklist]] · [[Deployment and Validation]]
+**[Download the Team 16 submission PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf)** · [[Deployment and Validation]]
 
-The single PDF exports [[Design Process Overview]] and [[Ethical Considerations]] with the supplied team cover. The checklist maps the brief to evidence and records remaining team actions.
+The single PDF exports [[Design Process Overview]] and [[Ethical Considerations]] with the supplied team cover. The team reports that the PDF has been submitted on its behalf.
 
 ## Built for the moments when staying connected gets hard
 

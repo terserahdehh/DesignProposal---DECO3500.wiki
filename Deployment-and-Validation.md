@@ -2,7 +2,7 @@
 
 # Deployment and validation
 
-Verified on **25 October 2026 (Brisbane)**. [Full validation record](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/VALIDATION-2026-10-25.md) · [Development guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/DEVELOPMENT.md) · [[Submission and Checklist]]
+Verified on **25 October 2026 (Brisbane)**. [Full validation record](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/VALIDATION-2026-10-25.md) · [Development guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/DEVELOPMENT.md)
 
 ## Working production prototype
 
@@ -18,7 +18,7 @@ There are now two explicit source configurations: `prototype/vercel.json` when d
 
 The locked install, **120 tests**, **18 local browser checks** and both cloud builds passed. All **18 live browser checks** passed after the USB case was corrected to select USB explicitly on hosted HTTPS. Public `/`, `/phone` and `/phone/` returned HTTP 200 and rendered without uncaught page errors. Hardware browser checks use protocol doubles, not physical radios. No firmware or saved band presets were changed in this audit.
 
-The **15-page [submission PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf)** contains all supplied cover details and every text block from the two exported wiki sources, with figures, references and 26 clickable links. Text is black, within the page margins, and pages were rendered for inspection. The GitHub copy matched the local file byte for byte. Both video pages, poster, brochure and promotional website returned HTTP 200; [[Promotional Materials]] and [[Submission and Checklist]] link each item.
+The **15-page [submission PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf)** contains all supplied cover details and every text block from the two exported wiki sources, with figures, references and 26 clickable links. Text is black, within the page margins, and pages were rendered for inspection. The GitHub copy matched the local file byte for byte. Both video pages, poster, brochure and promotional website returned HTTP 200; [[Promotional Materials]] links each item.
 
 ## Separate failing GitHub integration
 

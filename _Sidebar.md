@@ -4,7 +4,6 @@
 
 - [[Home]]
 - [[Promotional Materials]]
-- [[Submission and Checklist]]
 - [Submission PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf)
 - [[Deployment and Validation]]
 
