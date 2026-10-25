@@ -17,7 +17,7 @@ Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF
 | Interview 5 — Syifa / P5 (page 23) | Concert entry, separation, messaging, attention and sensory preferences | Different queue numbers separated friends; delayed WhatsApp messages, loud music, battery limits and crowding complicated coordination; vibration should be adjustable or disabled |
 | [Usability Testing Transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf) | Three-page post-test discussion with Participants 1–5 | Useful directional guidance; sideways-movement inconsistency, subtle brightness changes and unclear proximity dots |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
-| [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two users reviewing the scenarios | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
+| [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/evaluation.md) | Scenario walkthrough and think-aloud interview with two users reviewing the scenarios | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
 | [Serafina user testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/serafina/usability-test-01.md) | Two participants reviewed the early concept and demonstration. | Prepared messages and customisation were useful; the simple watch design appealed; clear instructions or a short how-to video were suggested. |
 | [Syifa user testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/syifa/usability-test-01.md) | One participant reviewed the early screens and explained what they expected. | Clearer buttons and friend colours, permission before finding someone, more specific messages and replies, and clearer SOS use. |
 
@@ -34,7 +34,7 @@ Alongside the interviews, each of us looked at online discussions and related re
 
 Across these notes, we found similar problems: friends lose contact, calls are hard to hear and searching takes attention away from the event. This supported our focus on simple friend-finding cues and prepared messages.
 
-[Team research notes](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/Team%20Research%20Tasks.docx)
+[Team research notes](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/research-notes.md)
 
 ## What the survey told us
 
