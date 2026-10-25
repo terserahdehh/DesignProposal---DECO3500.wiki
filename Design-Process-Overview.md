@@ -57,7 +57,7 @@ The software and hardware checks helped us test messages, controls and failure s
 
 ## Team contributions
 
-Amy conducted Interviews 1 and 2 and the scenario evaluation, created the brochure and video. Serafina conducted Interview 3, created the promotional website and poster with Syifa, and edited the video created by Amy. Nayaka conducted Interview 4, contributed research synthesis and early feedback, and mainly handled hardware, coding, technical integration and deployment. Syifa conducted Interview 5. Serafina and Syifa also helped with hardware and coding. We coordinated through WhatsApp and discussions in class.
+All four members contributed interview analysis, online research and secondary research. Amy conducted Interviews 1 and 2 and the scenario evaluation, created the brochure and video. Serafina conducted Interview 3, created the promotional website and poster with Syifa, and edited the video created by Amy. Nayaka conducted Interview 4, contributed research synthesis and early feedback, and mainly handled hardware, coding, technical integration and deployment. Syifa conducted Interview 5. Serafina and Syifa also helped with hardware and coding. We coordinated through WhatsApp and discussions in class.
 
 Our website, poster, brochure and videos introduce the concept and show the prototype. The demonstration is designed for two visitors to send and receive messages, with an explanation of how location sharing works and its limits.
 

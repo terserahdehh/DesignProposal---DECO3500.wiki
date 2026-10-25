@@ -18,7 +18,21 @@ Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF
 | [Usability Testing Transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf) | Three-page post-test discussion with Participants 1–5 | Useful directional guidance; sideways-movement inconsistency, subtle brightness changes and unclear proximity dots |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
 | [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two users reviewing the scenarios | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
-| [Nayaka research pack](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/README.md) | Linked netnography and literature | Contextual support and design principles; not a representative survey |
+
+## Research by each team member
+
+Alongside the interviews, each of us looked at online discussions and related research, then analysed the interview findings.
+
+| Team member | Research and main findings |
+| --- | --- |
+| Serafina | Interview 3, Reddit discussions about concert experiences and research on festival mobile apps. Her analysis highlighted poor reception, agreed meeting points, feeling safer with friends and a preference for a small wearable with simple signals. |
+| Syifa | Interview 5, Reddit discussions about losing friends and time spent finding them, and research on festival mobile apps. Her analysis highlighted delayed messages, loud music, crowded spaces, low battery and the stress of being separated. |
+| Amy | Interviews 1 and 2, TikTok posts and comments about losing friends and attending concerts together, and research on festival mobile apps. Her analysis highlighted delayed communication, changing locations, group planning, phone use and control over sharing. |
+| Nayaka | Interview 4, Reddit discussions about finding friends without reception and phone use at festivals, and research on musical haptic wearables. His analysis highlighted unreliable reception, simple direction cues and giving users control over vibration. |
+
+Across these notes, we found similar problems: friends lose contact, calls are hard to hear and searching takes attention away from the event. This supported our focus on simple friend-finding cues and prepared messages.
+
+[Team research notes](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/Team%20Research%20Tasks.docx)
 
 ## What the survey told us
 
@@ -80,6 +94,8 @@ P2 wanted optional use, clear sharing controls and reasonable cost. Amy's evalua
 **What this means for PulseBand:** people need to choose when to share their location and when to stop. The current /phone page explicitly starts and stops location updates, but does not implement a per-search acceptance or privacy mode on the watch.
 
 ## Other research
+
+Serafina, Syifa and Amy also looked at [The Role of Mobile Applications in the Consumer Experience at Music Festivals](https://doi.org/10.3727/152599515X14229071392909). Their notes connected phone use at festivals with communication, event information and battery concerns. This helped us think about small wearable interactions that could reduce repeated phone use.
 
 Turchet, West and Wanderley's [musical haptic wearable research](https://doi.org/10.1007/s00779-020-01395-2), also [summarised by their laboratory](https://www.idmil.org/publication/touching-the-audience-musical-haptic-wearables-for-augmented-and-participatory-live-music-performances/), reports concert experiments in which appreciation of vibration varied. This supports investigating personalisation and adaptation. It does **not** establish that PulseBand's messages, direction or accessibility are effective; the devices and tasks differ.
 
