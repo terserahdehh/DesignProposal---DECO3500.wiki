@@ -41,9 +41,9 @@ Both videos, the poster and the brochure are stored in the repository's [promoti
 
 The combined document contains Interviews 1 and 2 conducted by Amy, Interview 3 by Serafina, Interview 4 by Nayaka and Interview 5 by Syifa. [[Research and Insights]] connects these accounts to the design findings.
 
-### Google Forms survey evidence
+### Survey results
 
-The [original survey screenshot](Research-and-Insights#google-forms-survey-evidence) is available in [[Research and Insights]]. It shows **27 responses**, with **48.1%** selecting locating or reuniting with friends and **29.6%** selecting communicating with friends as their greatest difficulty.
+Of **27 respondents**, **13 (48.1%)** chose locating or reuniting with friends as their biggest difficulty and **8 (29.6%)** chose communicating with friends. Their answers about poor reception, loud music and typing in crowds helped us focus on quick messages and simple friend-finding cues on a wristband.
 
 ## Design journey
 

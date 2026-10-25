@@ -8,11 +8,16 @@ Our research question is: **How might technology help concert and festival atten
 
 ## Research shaped the priorities
 
+Our survey received 27 responses. Thirteen people (48.1%) selected locating or reuniting with friends as their greatest difficulty, and eight (29.6%) selected communicating with friends. These were the two biggest problems, so we made them the focus of PulseBand.
+
+Written answers described poor reception, music that made calls hard to hear and difficulty typing while surrounded by people. Some had to leave the performance area to find a signal. This led us towards a wearable that could show a simple direction and send prepared messages without typing. Ten respondents wanted a friend's approximate direction or distance, and five wanted quick updates, which also supported these choices.
+
+
 Interviews 1 and 2 describe delayed group messages, loud environments and reconnection using landmarks. Participant 1 described being unable to find friends after buying water, while Participant 2 described the extra coordination work carried by a relative. Both wanted short essential communication, control over sharing and fewer interruptions. In Interview 3, Serafina's participant described agreed meeting spots when phone reception failed. This helped us see that friends should be able to do different things during an event and still have a way to reconnect.
 
 Interview 4, conducted by Nayaka, similarly identifies unreliable reception and crowding as central issues. It also cautions against treating hearing needs as uniform: vibration can be useful, uncomfortable or distracting depending on the person. Interview 5, conducted by Syifa, describes separation during entry, delayed WhatsApp messages, loud music and a preference for controllable vibration. The interviews led us to prioritise brief group signals and reconnection over a large entertainment feature set. The research also contains memory-bookmarking and music-haptic ideas; those remain outside the implemented core.
 
-Our interviews gave us specific experiences to design around, though five people cannot represent every concertgoer.
+The survey helped us choose the main problems, while the interviews helped us understand them in more detail.
 
 ## From concept to wearable interaction
 

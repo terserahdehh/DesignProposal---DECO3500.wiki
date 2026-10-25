@@ -15,19 +15,31 @@ Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF
 | Interview 3 — Serafina / P3 (page 11) | Concert/festival experiences, reception, staying together and venue information | Agreed meeting spots, difficult communication without signal, and brief access to useful event information |
 | Interview 4 — Nayaka / P4 (page 18) | One concertgoer's experience, including individual hearing needs | Reception, crowding, simple signage and individual haptic preferences |
 | Interview 5 — Syifa / P5 (page 23) | Concert entry, separation, messaging, attention and sensory preferences | Different queue numbers separated friends; delayed WhatsApp messages, loud music, battery limits and crowding complicated coordination; vibration should be adjustable or disabled |
-| [Google Forms survey screenshot](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/images/google-forms-survey-evidence.png) | 27 responses to a question about the greatest difficulty at concerts/music festivals; visible written-response excerpts | 48.1% selected locating or reuniting with friends; 29.6% selected communicating with friends |
 | [Usability Testing Transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf) | Three-page post-test discussion with Participants 1–5 | Useful directional guidance; sideways-movement inconsistency, subtle brightness changes and unclear proximity dots |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
 | [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two users reviewing the scenarios | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
 | [Nayaka research pack](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/README.md) | Linked netnography and literature | Contextual support and design principles; not a representative survey |
 
-## Google Forms survey evidence
+## What the survey told us
 
-![Original Google Forms screenshot showing 27 responses: 48.1% selected locating or reuniting with friends, and 29.6% selected communicating with friends; visible written responses describe reception, noise and crowding](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/research-findings/team/images/google-forms-survey-evidence.png)
+Our survey received **27 responses**. We asked each person which area had caused them the greatest difficulty at a concert or music festival.
 
-The survey screenshot shows **27 responses**. **48.1%** selected locating or reuniting with friends as their greatest difficulty, while **29.6%** selected communicating with friends. These findings support the focus on reconnection and quick signals.
+| Greatest difficulty | Responses | Percentage |
+| --- | --- | --- |
+| Locating or reuniting with friends | 13 | 48.1% |
+| Communicating with friends | 8 | 29.6% |
+| Finding stages, facilities or other places in the venue | 3 | 11.1% |
+| Using a phone while staying engaged in the event | 3 | 11.1% |
 
-The visible written responses describe poor reception, difficulty contacting a separated friend, loud music and crowded venues. Only the two percentages explicitly labelled in the screenshot are reported here. The original screenshot is preserved unchanged in the repository.
+Finding friends and communicating were the two biggest problems, together accounting for 21 of the 27 responses. This is why we made Find Friend and quick messages the focus of PulseBand.
+
+The written answers helped explain what was going wrong. People described weak or missing reception, calls they could not hear over the music, and difficulty typing in a crowd. Some moved away from the performance to find a signal. Others stayed together even when they wanted to do different things, or agreed on a meeting point because messaging was unreliable.
+
+We chose a wristband so people could check a direction or send a short message without repeatedly taking out their phone. The arrow and proximity light were intended to give a simple idea of where a friend was and whether they were getting closer. Prepared messages let users send updates such as “Wait there” or “Meet me” without typing or trying to speak over the music.
+
+The support question also backed these choices: 10 respondents selected a friend's approximate direction or distance, and 5 selected quick updates. These were design preferences, not tests of our prototype.
+
+We wanted the bands to communicate without relying on venue mobile reception. Our physical bands send messages directly using ESP-NOW, while Bluetooth is used for setup. The arrow uses shared phone coordinates, so its accuracy depends on those coordinates.
 
 ## What we found
 
@@ -78,8 +90,10 @@ The research pack links online discussions about [finding friends without recept
 - We spoke to a small number of people, including people reviewing example scenarios. Their experiences do not represent every concert or accessibility need.
 - Interview accounts are retrospective; they do not substitute for observation in the intended use environment.
 - The early test was narrated and Amy's evaluation was a mock-up walkthrough. These sessions explored how people understood the screens, rather than how they used the physical bands on their own.
-- The Google Forms screenshot records 27 responses and the two labelled percentages above. It includes selected written responses, but not the full response export, recruitment method or collection date. This is contextual survey evidence rather than prototype task-performance data.
+- The survey describes people's past experiences and preferred support. It does not measure how well PulseBand works.
 - Further research should observe two-person coordination, message interpretation, consent and recovery when direction or communication fails.
 
 
 *Interview page numbers refer to the combined five-interview PDF.*
+
+[Survey response totals](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/survey-results.csv)

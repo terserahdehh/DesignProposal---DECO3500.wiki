@@ -6,6 +6,9 @@ We wanted friends to send quick updates and find each other at concerts without 
 
 ## From research to requirements
 
+The survey's two biggest problems were finding friends (13 of 27 responses) and communicating with friends (8 of 27). Poor reception, loud music and difficulty typing helped us decide what the wearable needed to do: give simple direction cues and let people send prepared messages quickly.
+
+
 All interview references use the [combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf), containing Interviews 1–5.
 
 | What users need | What the prototype offers |
