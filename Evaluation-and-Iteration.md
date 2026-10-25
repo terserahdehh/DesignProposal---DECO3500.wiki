@@ -32,6 +32,12 @@ They also found “Taking a Break” unclear and suggested messages such as “C
 
 The participant understood that SOS went to friends, but worried about accidental use or jokes. They suggested a cancellation period and clear information about who needed help. The session used the interface concept, not working tracking hardware.
 
+### What we learnt from the early testing
+
+The feedback supported keeping the watch simple, with a short menu and prepared messages that users could customise before the event. It also showed that the buttons, friend colours and lights needed a clear introduction, such as a short how-to video.
+
+Messages needed to explain what the sender wanted, who would receive them and whether they had arrived. Finding a friend also involved agreeing who would move or wait, and giving the other person a choice about being found. Participants wanted the arrow explained as a direction rather than a walking route, and SOS to be clear and easy to cancel. Simple replies and permission for each Find Friend request remained ideas for further development.
+
 ## Physical prototype testing
 
 In the later Find Friend testing, five participants tried **two physical ESP32 bands**. They tested the direction arrow, proximity lights and the four dots on the display. This was separate from the earlier web prototype sessions.
@@ -45,26 +51,6 @@ Participants found the direction cue useful, but said it could become confusing 
 | The four dots were unclear. | Extra indicators can make the screen more confusing rather than more helpful. |
 
 These findings point towards clearer direction, stronger proximity feedback and a simpler display. They describe what needs improvement, rather than changes we have confirmed in every version of the prototype.
-
-## What this means for the design
-
-**Keep the interaction short.** People liked being able to send a prepared message instead of typing. The companion page lets them prepare messages before using the band.
-
-**Make messages clear.** A message needs enough context for the friend receiving it. “Meet at our checkpoint” gives a clearer next step than a status alone. The band shows the recipient before sending and the sender when a message arrives.
-
-**Help both friends make a plan.** Finding someone still involves deciding who moves and who waits. The current bands can exchange messages, but they do not have dedicated “I'll wait” or “Not now” reply buttons.
-
-**Be clear about location accuracy.** A distance on screen can look exact even when the coordinates are inaccurate. Our bands show an approximate direction from north; they do not give a route through the crowd or adjust to the direction the wearer's wrist is facing.
-
-**Give people control.** Users can start and stop sharing location on the companion page. Accepting or refusing each Find Friend request on the watch is not implemented.
-
-**Keep SOS understandable.** The current version needs three OK presses to send an alert to the paired friend. It does not contact event staff. Earlier feedback raised concerns about whether three presses would be easy enough in a stressful situation.
-
-## Other checks on the physical bands
-
-Alongside user feedback, we tested messages between the two bands, saved messages, incoming popups, touchscreen controls and SOS confirmation. Development also involved fixing repeated popups, connection problems and unwanted touch actions.
-
-These checks helped us get the prototype working. They do not tell us how reliably it would work in a busy concert. Location accuracy, radio range in crowds, comfort and visibility still need testing in that setting.
 
 ## Supporting material
 
