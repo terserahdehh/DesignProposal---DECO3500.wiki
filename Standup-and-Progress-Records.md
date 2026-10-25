@@ -4,7 +4,7 @@
 
 **Record type:** documentation update from the supplied combined interview document, not a meeting record.
 
-- All four interviews are now in one [23-page Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf).
+- All five interviews are now in one [26-page Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf).
 - The individual interview documents, separate transcript and separate analysis file have been replaced by the combined PDF.
 - README and wiki source links now use the combined document.
 
@@ -47,7 +47,7 @@ See [[Prototype and Usage Guide]] for the implemented scope and [[Promotional Ma
 
 | Area | Progress |
 | --- | --- |
-| User research | Four interviews in the combined PDF: Amy conducted Interviews 1 and 2, Serafina conducted Interview 3, and Nayaka conducted Interview 4; supporting evaluations and analysis informed the design. |
+| User research | Five interviews in the combined PDF: Amy conducted Interviews 1 and 2, Serafina conducted Interview 3, Nayaka conducted Interview 4, and Syifa conducted Interview 5; supporting evaluations and analysis informed the design. |
 | Requirements | Research-to-requirement mapping is documented in [[Experience Requirements]]. |
 | Design | Earlier concept sketches developed into the wearable interface, friend colours, quick messages and companion message setup. |
 | Functional prototype | The project progressed from a web simulation to a physical Nayaka/Syifa band pair, with Serafina and Syifa assisting Nayaka's hardware and coding work. |
@@ -76,4 +76,4 @@ The team confirmed the following division of work. Responsibilities overlapped, 
 | Amy | Interviews 1 and 2; proxy evaluation; brochure; video creation. After Week 9, Amy focused on the video. |
 | Andhika Nayaka | Interview 4, research synthesis and early feedback; main responsibility for hardware, coding, technical integration and deployment. |
 | Serafina | Interview 3; assistance with hardware and coding; promotional website and poster with Syifa; video editing. |
-| Syifa Ananda | Assistance with hardware and coding; promotional website and poster with Serafina. |
+| Syifa Ananda | Interview 5; assistance with hardware and coding; promotional website and poster with Serafina. |

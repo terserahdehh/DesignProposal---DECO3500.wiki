@@ -4,9 +4,9 @@
 
 **How might technology help concert and festival attendees stay connected, communicate, and navigate crowded venues without distracting them from the live experience?**
 
-The research examines communication, separation, attention and accessibility in concert-going groups. **[Read all interview transcripts in one PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)**: four interviews across 23 pages. This is the single source for interview transcripts, replacing the earlier individual files.
+The research examines communication, separation, attention and accessibility in concert-going groups. **[Read all interview transcripts in one PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)**: five interviews across 26 pages. This is the single source for interview transcripts, replacing the earlier individual files.
 
-Participant labels P1–P4 below refer to Participants 1–4 in the combined PDF. Evaluation participant labels belong to separate sessions.
+Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF. Evaluation participant labels belong to separate sessions.
 
 | Evidence | Scope | What it contributes |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Participant labels P1–P4 below refer to Participants 1–4 in the combined PDF
 | [Interview 2 — Amy / P2](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=6), starts on PDF page 6 | Festival experiences, intentional separation and wearable preferences | Planned separation, unequal coordination work, phone handling and minimal wearable actions |
 | [Interview 3 — Serafina / P3](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=11), starts on PDF page 11 | Concert/festival experiences, reception, staying together and venue information | Agreed meeting spots, difficult communication without signal, and brief access to useful event information |
 | [Interview 4 — Nayaka / P4](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=18), starts on PDF page 18 | One concertgoer's experience, including individual hearing needs | Reception, crowding, simple signage and individual haptic preferences |
+| [Interview 5 — Syifa / P5](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=23), starts on PDF page 23 | Concert entry, separation, messaging, attention and sensory preferences | Different queue numbers separated friends; delayed WhatsApp messages, loud music, battery limits and crowding complicated coordination; vibration should be adjustable or disabled |
 | [Google Forms survey screenshot](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/images/google-forms-survey-evidence.png) | 27 responses to a question about the greatest difficulty at concerts/music festivals; visible written-response excerpts | 48.1% selected locating or reuniting with friends; 29.6% selected communicating with friends |
 | [Usability Testing Transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf) | Three-page post-test discussion with Participants 1–5 | Useful directional guidance; sideways-movement inconsistency, subtle brightness changes and unclear proximity dots |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
@@ -32,7 +33,7 @@ The visible written responses describe poor reception, difficulty contacting a s
 
 ### 1. Reliable coordination matters at moments of separation
 
-P1 described returning after buying water and failing to locate the group; delayed messages and inaudible calls prolonged reconnection. P2 described moving to an agreed landmark after unsuccessful messaging. P3 also described agreeing on a spot because friends could not rely on calls when reception failed. Together, these accounts show why a useful system must handle both intentional separation and changing locations.
+P1 described returning after buying water and failing to locate the group; delayed messages and inaudible calls prolonged reconnection. P2 described moving to an agreed landmark after unsuccessful messaging. P3 also described agreeing on a spot because friends could not rely on calls when reception failed. P5 described separation caused by different entry queue numbers and delayed WhatsApp messages while coordinating with a friend. Together, these accounts show why a useful system must handle both intentional separation and changing locations.
 
 **Design implication:** prioritise short updates and reconnection. Keep a pre-agreed checkpoint as a social fallback. A direct radio link can reduce dependence on venue internet for the physical pair, but range and crowd reliability must be tested.
 

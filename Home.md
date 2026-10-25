@@ -37,9 +37,9 @@ All four supplied files are stored in the repository's [promotional-materials fo
 
 ## Research interviews
 
-**[Read all interview transcripts (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)** · 4 interviews · 23 pages
+**[Read all interview transcripts (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)** · 5 interviews · 26 pages
 
-The combined document contains Interviews 1 and 2 conducted by Amy, Interview 3 by Serafina and Interview 4 by Nayaka. [[Research and Insights]] connects these accounts to the design findings.
+The combined document contains Interviews 1 and 2 conducted by Amy, Interview 3 by Serafina, Interview 4 by Nayaka and Interview 5 by Syifa. [[Research and Insights]] connects these accounts to the design findings.
 
 ### Google Forms survey evidence
 
