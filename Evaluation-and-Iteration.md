@@ -62,3 +62,11 @@ These findings point towards clearer direction, stronger proximity feedback and 
 - [Syifa's concept testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/syifa/usability-test-01.md)
 - [Physical Find Friend testing transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)
 - [Testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4)
+
+## Evidence quality and current engineering verification
+
+The retained five-person physical-session transcript is a qualitative discussion. It contains no controlled task timings, task success denominator or measured accuracy benchmark. Its participant labels are specific to that session. The early web walkthroughs, interview sample and later physical session must not be combined into a fabricated total of unique participants. Exact evaluation dates relative to the exhibit should be supplied from genuine team records if available.
+
+On 25 October 2026, the repository's 120 existing tests and 18 local browser checks passed. All 18 browser checks also passed against the production site after a test was corrected to select USB explicitly, since hosted HTTPS defaults to Bluetooth. These checks use browser hardware protocol doubles and a local WebRTC integration; they do not constitute a new physical-band test or human study. Public `/`, `/phone` and `/phone/` routes returned HTTP 200 with no uncaught page errors. See [[Deployment and Validation]].
+
+[The exhibit pitch and visitor flow](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/EXHIBIT-PITCH.md) now provides a script for demonstrating sender/receiver roles, cancellation and uncertainty. This is preparation material, not a claim that the script was used at the assessed event. The proposed next user study should observe unassisted interpretation, safe movement, refusal, visibility and message ambiguity; no new participant outcomes are invented.
