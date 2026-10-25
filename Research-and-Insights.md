@@ -18,6 +18,7 @@ Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF
 | [Usability Testing Transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf) | Three-page post-test discussion with Participants 1–5 | Useful directional guidance; sideways-movement inconsistency, subtle brightness changes and unclear proximity dots |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
 | [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two users reviewing the scenarios | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
+| [Serafina user testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/serafina/usability-test-01.md) | Two participants reviewed the early concept and demonstration. | Prepared messages and customisation were useful; the simple watch design appealed; clear instructions or a short how-to video were suggested. |
 
 ## Research by each team member
 
@@ -25,7 +26,7 @@ Alongside the interviews, each of us looked at online discussions and related re
 
 | Team member | Research and main findings |
 | --- | --- |
-| Serafina | Interview 3, Reddit discussions about concert experiences and research on festival mobile apps. Her analysis highlighted poor reception, agreed meeting points, feeling safer with friends and a preference for a small wearable with simple signals. |
+| Serafina | Interview 3, Reddit discussions about concert experiences and research on festival mobile apps. Her analysis highlighted poor reception, agreed meeting points, feeling safer with friends and a preference for a small wearable with simple signals. She also tested the early concept with two participants. |
 | Syifa | Interview 5, Reddit discussions about losing friends and time spent finding them, and research on festival mobile apps. Her analysis highlighted delayed messages, loud music, crowded spaces, low battery and the stress of being separated. |
 | Amy | Interviews 1 and 2, TikTok posts and comments about losing friends and attending concerts together, and research on festival mobile apps. Her analysis highlighted delayed communication, changing locations, group planning, phone use and control over sharing. |
 | Nayaka | Interview 4, Reddit discussions about finding friends without reception and phone use at festivals, and research on musical haptic wearables. His analysis highlighted unreliable reception, simple direction cues and giving users control over vibration. |

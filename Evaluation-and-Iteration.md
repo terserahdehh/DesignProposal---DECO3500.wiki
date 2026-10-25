@@ -8,6 +8,14 @@ The early feedback was positive about short messages and a wrist-worn device. Ho
 
 In the scenario walkthrough, messages such as “Taking a break” also raised questions. Should the other person wait, follow or carry on? Participants wanted to know who would receive a message and whether it had arrived. They also wanted a choice about sharing their location.
 
+## Serafina's concept testing
+
+Serafina showed the early concept to two participants. They liked the prepared messages because typing on a watch would be tedious, and liked being able to customise the messages. The simple menu, few buttons and familiar watch shape also appealed to them.
+
+One participant suggested clear instructions or a short video showing how to use the band. They preferred a wristband to a necklace, which they expected to be less comfortable. This feedback supported keeping the interaction simple and explaining the controls before use.
+
+At this stage, friend-finding was still simulated. The discussion gave us feedback on the idea and design, rather than evidence of working location tracking.
+
 ## Find Friend testing
 
 The later testing involved five participants and focused on direction and proximity feedback.
@@ -44,6 +52,7 @@ These checks helped us get the prototype working. They do not tell us how reliab
 
 ## Supporting material
 
+- [Serafina's concept testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/serafina/usability-test-01.md)
 - [Early concept feedback](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md)
 - [Scenario walkthrough](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx)
 - [Find Friend testing transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)
