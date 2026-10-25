@@ -54,7 +54,7 @@ The arrow also cannot account for barriers or a crowded path, so an agreed meeti
 
 ## Team contributions
 
-All four members contributed interview analysis, online research and secondary research. Amy conducted Interviews 1 and 2 and a scenario evaluation, and created the brochure and video. Serafina conducted Interview 3 and early user testing, created the website and poster with Syifa, and edited Amy's video. Syifa conducted Interview 5 and an early walkthrough, and helped with hardware and coding. Nayaka conducted Interview 4 and early concept testing, and mainly handled coding, hardware integration and deployment. Serafina also helped with hardware and coding. We coordinated through WhatsApp and discussions in class.
+All four members contributed interview analysis, online research and secondary research. Amy conducted Interviews 1 and 2 and a scenario evaluation, created the brochure and video, revised content and edited poster. Serafina conducted Interview 3 and early user testing, created the website and poster with Syifa, and edited Amy's video. Syifa conducted Interview 5 and an early walkthrough, and helped with hardware and coding. Nayaka conducted Interview 4 and early concept testing, and mainly handled coding, hardware integration and deployment. Serafina also helped with hardware and coding. We coordinated through WhatsApp and discussions in class.
 
 ## Evidence and references
 
