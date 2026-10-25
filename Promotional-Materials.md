@@ -1,4 +1,4 @@
-[[Home]] · [[Design Process Overview]] · [[Evaluation and Iteration]] · [[Tradeshow and Submission]]
+[[Home]]
 
 # Stay connected. Feel the moment.
 
@@ -20,7 +20,7 @@ Introduces the PulseBand concept and wearable experience.
 
 **1:15** · [Watch on the website](https://deco-3500-website-promo.vercel.app/#testing) · [Open the original MP4 on GitHub](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4)
 
-**[Read the usability-testing transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages. The transcript records feedback from Participants 1–5; the promotional website also reports five participants testing friend-finding and proximity interactions. Feedback concerned direction consistency, subtle brightness changes and redundant proximity dots. See [[Evaluation and Iteration]] and the [sourced testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) for interpretation and limits.
+**[Read the usability-testing transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages. Five participants gave feedback on friend-finding. They found the direction useful, but noticed inconsistent cues when moving sideways, small changes in brightness and confusing proximity dots.
 
 ## A2 poster
 
@@ -51,4 +51,4 @@ Introduces the PulseBand concept and wearable experience.
 
 The original files are preserved in the repository. Durations are rounded to the nearest second; the PDFs provide full-resolution reading and printing.
 
-The materials present the intended experience; use [[Prototype and Usage Guide]] for implemented functionality and the distinction between the simulator and physical pair.
+The materials introduce the concept. Some features shown belong to the web simulation; the physical prototype connects two bands.

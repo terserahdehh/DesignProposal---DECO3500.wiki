@@ -1,4 +1,4 @@
-[[Home]] · [[Research and Insights]] · [[Prototype and Usage Guide]] · [[Evaluation and Iteration]]
+[[Home]]
 
 ## Opportunity
 
@@ -8,22 +8,19 @@ We wanted friends to send quick updates and find each other at concerts without 
 
 All interview references use the [combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf), containing Interviews 1–5.
 
-| ID | Experience requirement | Evidence | Current status | Acceptance check |
-| --- | --- | --- | --- | --- |
-| R1 | Send a small set of essential messages without typing on the wrist | Interviews 1, 2 and 4 | Physical presets and confirmation flow implemented; web simulation also available | New user selects and sends a prepared message unassisted |
-| R2 | Prepare and personalise messages before the event | Interviews; both early evaluations | /phone supports up to 8 presets, each 40 printable ASCII characters; manual acknowledged sync and flash persistence | Edit on companion page, sync, disconnect, restart band and verify menu content |
-| R3 | Make sender and recipient clear | Amy evaluation, finding 4 | Physical confirmation names the paired recipient; incoming popup names sender and uses colour | Both users correctly identify who sent and who receives the message |
-| R4 | Distinguish device receipt, unconfirmed delivery and human acknowledgement | Amy evaluation, findings 2–4 | ESP-NOW and WebRTC application acknowledgements; no wearer-read receipt or structured reply flow | Recipient offline produces honest feedback; users understand “Received by band” |
-| R5 | Offer simple friend guidance without implying exact location or a safe route | Early light confusion; Amy findings 6–8 | Physical north-up arrow, approximate distance, quarter-ring and quality checks; web direction/proximity simulated | Users explain north-up orientation and choose a safe route independently |
-| R6 | Stop displaying confident guidance when location/status is unusable | Amy finding 7; hardware constraints | Freshness and overlapping-fix checks; direction suppressed when stale/uncertain/offline | Expire a fix or disconnect peer; users notice guidance is unavailable |
-| R7 | Support voluntary, temporary sharing and reciprocal reconnection | Interviews; Amy findings 5 and 10 | /phone explicit start/stop; fixes expire; per-search consent, privacy mode and waiting replies pending | Users start and stop sharing; later prototype tests refusal, waiting and cancellation |
-| R8 | Keep normal interactions brief and easy to recover from | Interviews; early evaluation | Back/OK/Next; cancel and dismiss paths implemented | Unassisted users cancel a message and return from finding without assistance |
-| R9 | Use visual information and optional, controllable tactile feedback | Interviews 1, 2 and 4 | Web haptics on/off and reduced-motion handling; physical vibration absent | Text and labels remain understandable without colour or vibration; later haptic intensity tested |
-| R10 | Support real interaction between at least two people | Social concept; assignment brief | Two fixed physical peers and separate two-browser WebRTC messaging; four-person simulator | Two participants alternate sender/recipient roles; report exact transport used |
-| R11 | Explain connectivity honestly | Reception findings; early evaluation | ESP-NOW for bands; BLE for phone configuration; WebRTC for browsers | Users distinguish band radio range from internet availability and recover after disconnection |
-| R12 | Prevent accidental SOS and explain its destination | Amy finding 9 | Three separate OK confirmations and cancellation; peer alert only | Cancel without sending, then intentionally send; recipient identifies peer alert scope |
-
-**Exhibit scope:** R1–R6, R8 and R10–R12 describe the core demonstration. R7 is partially implemented through location start/stop controls; per-search consent and structured replies are absent. R9 includes web feedback, while physical vibration is outside the current build.
+| What users need | What the prototype offers |
+| --- | --- |
+| Send a quick update without typing on the wrist. | Prepared messages selected on the band. |
+| Prepare their own messages before the event. | A companion page for editing and saving messages to the band. |
+| Know who they are messaging. | A recipient name before sending and a sender name on incoming messages. |
+| Know whether a message arrived. | Confirmation from the receiving band, or a warning if delivery is unconfirmed. This does not mean the person has read it. |
+| Get a simple idea of where a friend is. | An approximate arrow and distance based on shared phone locations. |
+| Notice when direction is unavailable. | The arrow disappears when locations are too old, uncertain or unavailable. |
+| Choose when to share location. | Start and stop controls on the companion page. The watch cannot accept or refuse individual finding requests. |
+| Cancel an action or return to another screen. | Back, Next and OK controls, with cancellation before sending. |
+| Understand the display without relying only on colour. | Names and text alongside colour cues. The physical bands have no vibration motor. |
+| Communicate with another person. | Two physical bands can exchange messages. Larger groups are only represented in the simulator. |
+| Send an urgent alert deliberately. | Three OK presses to send SOS to the paired friend, with an option to cancel. It does not contact staff. |
 
 ## Core scenarios
 
@@ -32,23 +29,12 @@ All interview references use the [combined Interview Transcripts PDF](https://gi
 3. **Unavailable information:** a phone fix expires or a peer disconnects. The wearer recognises uncertainty and uses the agreed meeting plan.
 4. **Control and cancellation:** a wearer cancels a message, stops location sharing or cancels SOS. The interface gives understandable feedback.
 
-## Social and location framework
+## Thinking about the group interaction
 
-We considered what people need to communicate, how they agree on a plan and how location and timing affect that interaction:
+Communication means getting a message to a friend. Coordination means agreeing what to do next, such as choosing a meeting point or deciding who waits. Cooperation means both people acting on that plan.
 
-| Lens | PulseBand application | Design question |
-| --- | --- | --- |
-| Communication | Prepared messages and sender-labelled incoming cues | Does the recipient understand the sender's intention? |
-| Awareness | Peer status, receipt feedback and location freshness | Is the information current and what does it actually establish? |
-| Coordination | Choosing a checkpoint, moving or waiting after a signal | Do both users know their roles? |
-| Cooperation | Two people act toward reconnection | Can they agree a plan rather than both moving unpredictably? |
-| Space | Friends distributed within one venue; obstacles and crowds affect movement | Can an approximate direct bearing be interpreted safely? |
-| Time | Short asynchronous signals; near-real-time phone updates with expiry | What happens when a message or position is delayed? |
-
-These questions helped us connect the wearable features to the situation in which friends would use them.
+We considered location and timing too. Friends may be on opposite sides of a venue, there may be barriers between them, and a delayed message may no longer describe where someone is. That is why an arrow and a delivered message are only part of finding each other again.
 
 ## What the prototype supports
 
-The physical firmware recognises Nayaka and Syifa as one configured pair. Four-person registration, arbitrary friend groups, venue routing, indoor localisation, wrist-relative direction, haptic motors, music synchronisation and emergency-service integration are outside its implemented scope. The web simulator can represent a larger group, but simulated results do not establish group radio performance.
-
-[[Evaluation and Iteration]] connects evaluation findings to the current design and future improvements. The team coordinates through WhatsApp and in-class discussions.
+The physical prototype connects the Nayaka and Syifa bands. It does not support adding more friends, indoor positioning, walking routes or music vibration. The arrow does not turn with the wearer's wrist, and SOS does not contact emergency services. Larger groups are only simulated in the web version.

@@ -1,76 +1,50 @@
-[[Home]] · [[Research and Insights]] · [[Experience Requirements]] · [[Ethical Considerations]]
+[[Home]]
 
-## What has been evaluated
+## Early feedback
 
-We evaluated the concept and interface with users, and tested the code and physical bands separately. Both mattered: a message can reach a band without being understood by the wearer, while an easy-to-follow mock-up can still be difficult to build reliably.
+We first used the browser prototype to explore the screens, messages and Find Friend interaction. This let people comment on the idea before we had the physical bands.
 
-| Activity | Evidence | What it can establish | Limit |
-| --- | --- | --- | --- |
-| Nayaka's early concept feedback | [Usability Test 01](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Relevance, appeal and unclear light metaphor | Narrated phone representation; two apparent respondents; uncertain speaker attribution; no independent task test |
-| Amy's proxy walkthrough | [Evaluation_Amy.docx](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Expected interaction, recipient ambiguity, coordination, privacy and perceived navigation risk | Two proxy users; screens explained in sequence; not functional hardware evaluation |
-| Later friend-finding/proximity testing | [Transcript PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf), [testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4), [poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) and [website](https://deco-3500-website-promo.vercel.app/#testing) | Post-test transcript identifies Participants 1–5; qualitative feedback on direction, brightness and redundant indicators | Post-test discussion and edited video; the records omit the full task protocol, session date, prototype version and individual task results |
-| Software and production-export checks | [12 October audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md) | Implementation and regression behavior under stated test conditions | Browser hardware/location responses in the software run were doubles |
-| Physical pair follow-up | Same audit and [hardware guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/README.md) | ESP-NOW messages, persistence, acknowledgement, touch and generated display behavior | Location checks used labelled demo coordinates; not crowded-venue or outdoor two-phone GPS validation |
+The early feedback was positive about short messages and a wrist-worn device. However, the lights were not always easy to understand. Some people needed an explanation of what the colours and brightness meant. The arrow was easier to recognise as a direction cue.
 
-Amy's source describes P1 as a regular concertgoer familiar with smartwatches and P2 as an occasional attendee with less compass experience. The purpose was to explore interpretation, not to establish representative usability scores. The results are qualitative; the records do not provide task-completion rates or average timings.
+In the scenario walkthrough, messages such as “Taking a break” also raised questions. Should the other person wait, follow or carry on? Participants wanted to know who would receive a message and whether it had arrived. They also wanted a choice about sharing their location.
 
-## Friend-finding testing
+## Find Friend testing
 
-**[Read the Usability Testing Transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages
+The later testing involved five participants and focused on direction and proximity feedback.
 
-The transcript records a post-test group discussion with speakers labelled **Participants 1–5**. It documents the participants’ feedback and the interviewer’s follow-up questions about direction, light brightness and proximity dots.
+Participants found the direction cue useful, but said it could become confusing when moving sideways. Changes in light brightness were also difficult to notice. The four proximity dots did not add much useful information and made the display harder to understand.
 
-The later friend-finding evaluation extends the early concept feedback and proxy walkthroughs. The [promotional website](https://deco-3500-website-promo.vercel.app/#testing) reports **five participants** testing friend-finding and proximity interactions. The [edited video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [A2 poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) are now stored in the repository.
-
-| Reported observation | Refinement direction |
+| Feedback | What we learnt |
 | --- | --- |
-| Directional guidance was useful, but sideways movement could make the cue inconsistent. | Improve direction consistency. |
-| Brightness changes were hard to notice. | Make proximity feedback more noticeable; faster blinking when closer was suggested. |
-| The four proximity dots were unclear and redundant. | Remove unnecessary indicators and simplify the display. |
+| The direction cue was useful but could be inconsistent. | The direction needs to be easier to follow when someone moves. |
+| Changes in brightness were too subtle. | Getting closer needs to produce a more noticeable change. One suggestion was faster blinking. |
+| The four dots were unclear. | Extra indicators can make the screen more confusing rather than more helpful. |
 
-These are qualitative findings and reported design directions, rather than measured success rates or proof that each change is implemented in current firmware. The transcript provides the post-test discussion; the full task protocol, testing date, independent task records, outdoor two-phone GPS validation and crowded-venue positioning checks are not documented in these materials. See the [sourced testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) for the evidence boundaries.
+These findings point towards clearer direction, stronger proximity feedback and a simpler display. They describe what needs improvement, rather than changes we have confirmed in every version of the prototype.
 
-## What we learnt and how it relates to the design
+## What this means for the design
 
-| Finding | Design consequence | Current response | Remaining work |
-| --- | --- | --- | --- |
-| Lights were not self-explanatory | Do not rely on an unlabeled glow | Named/colour-labelled friend selection; central arrow and physical quarter-ring | Test cue interpretation without explanation, including colour-vision differences |
-| Short wearable messages felt useful | Keep essential interactions quick | Saved presets; short menu; companion editing | Measure interaction effort in a realistic two-person task |
-| “Taking a break” leaves the response unclear | Communicate intention as well as status | Custom presets can express a plan | Structured replies such as waiting/coming remain unimplemented |
-| Recipients and delivery were unclear | Show destination and distinguish outcomes | Physical confirmation names peer; application/band acknowledgement | Test whether users confuse receipt with human attention; add explicit wearer replies if justified |
-| Finding someone requires reciprocal coordination | Both people need roles and choice | Peer messages can communicate plans manually | Find requests, acceptance/refusal and agreed move/wait state pending |
-| Exact distance/arrow implies accuracy and a route | Expose approximation and uncertainty | North-up label, approximate distance, reported quality and suppression | Evaluate orientation, safe-route interpretation and real phone accuracy |
-| Continuous checking may distract while walking | Encourage short stationary glances | Simple wearable screens and complementary ring | Observe glance behavior; physical haptic orientation cues are unavailable |
-| SOS confirmation prevents accidents but may be slow | Balance intent and ease during distress | Three distinct OK confirmations; cancellation | Compare confirmation gestures and accessible use with one hand |
-| Location sharing can create pressure to be trackable | Give visible control and temporary use | Explicit start/stop; expiry; no firmware location persistence | Per-search consent, watch privacy mode and session ending still pending |
-| Rotary and touch controls have different risks | Compare real interaction rather than preference alone | Current implemented pair uses LCD touch controls | No rotary-versus-touch comparison established |
+**Keep the interaction short.** People liked being able to send a prepared message instead of typing. The companion page lets them prepare messages before using the band.
 
-The table connects the feedback to our current design and the parts that still need work.
+**Make messages clear.** A message needs enough context for the friend receiving it. “Meet at our checkpoint” gives a clearer next step than a status alone. The band shows the recipient before sending and the sender when a message arrives.
 
-## Software and hardware testing
+**Help both friends make a plan.** Finding someone still involves deciding who moves and who waits. The current bands can exchange messages, but they do not have dedicated “I'll wait” or “Not now” reply buttons.
 
-The October audit reports corrections to stale Bluetooth guidance, repeated popup sequences, location input validation, location updates after disconnection, conflicting owner identity and the deployed /phone route. The physical follow-up found unwanted touch actions from raw contact reports; the firmware now dispatches completed SingleClick release gestures and de-duplicates them. The report records confirmed finger response and an unchanged touch count during hands-off expiry testing.
+**Be clear about location accuracy.** A distance on screen can look exact even when the coordinates are inaccurate. Our bands show an approximate direction from north; they do not give a route through the crowd or adjust to the direction the wearer's wrist is facing.
 
-The audit's software section reports **95 Node tests, 25 Python tests and 8 production-export browser tests**, plus native geometry/touch tests and a successful Expo export. Those are that report's counts at that point in development, not current test-suite totals.
+**Give people control.** Users can start and stop sharing location on the companion page. Accepting or refusing each Find Friend request on the watch is not implemented.
 
-Its physical follow-up reports **7 directional arc checks**, **26 display checks** with 24 framebuffer captures, and the full **13-check USB/ESP-NOW pair run**, including reset persistence, bidirectional messages, SOS and 60-second location expiry. Live companion checks on localhost and Vercel used the physical pair. Earlier browser BLE protocol checks are described in the hardware guide with separate scopes.
+**Keep SOS understandable.** The current version needs three OK presses to send an alert to the paired friend. It does not contact event staff. Earlier feedback raised concerns about whether three presses would be easy enough in a stressful situation.
 
-The audit describes reports and screenshots stored locally in ignored hardware/artifacts paths. Those files are not included in the public repository; the linked audit records the procedures and results.
+## Checking the physical prototype
 
-## What we would test next
+Alongside user feedback, we tested messages between the two bands, saved messages, incoming popups, touchscreen controls and SOS confirmation. Development also involved fixing repeated popups, connection problems and unwanted touch actions.
 
-A future two-person study would examine the complete interaction beyond the existing friend-finding feedback: preparing a message, interpreting it, agreeing who moves and recovering when location fails. The proposed setting is quiet and unobstructed, with voluntary participation, informed consent and the option to withdraw.
+These checks helped us get the prototype working. They do not tell us how reliably it would work in a busy concert. Location accuracy, radio range in crowds, comfort and visibility still need testing in that setting.
 
-| Task | Observe and record |
-| --- | --- |
-| Prepare, sync and send “Meet at our checkpoint” | Unassisted success, selection errors, cancellation and expected recipient |
-| Receive and interpret the signal | Correct sender and intention; whether recipient knows how to respond |
-| Agree who moves and who waits | Explicit coordination, conflicting plans and unresolved assumptions |
-| Use Find Direction with separate fresh phones | North-up understanding, uncertainty interpretation and safe-path decisions |
-| Encounter expired fixes or offline peer | Recognition, trust and choice of social fallback |
-| Stop sharing location | Whether the control is found and the outcome understood |
-| Cancel SOS, then intentionally trigger peer SOS | Accidental activation, confirmation effort and belief about staff contact |
+## Supporting material
 
-The proposed measures are task completion, assistance, time, errors and both users' interpretations. Comfort, visibility, voluntary sharing and the distribution of setup work are also relevant. Device receipt alone would not count as successful human communication.
-
-These tasks describe further testing. Per-search consent and structured replies would also need to be built before we could evaluate them.
+- [Early concept feedback](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md)
+- [Scenario walkthrough](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx)
+- [Find Friend testing transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)
+- [Testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4)

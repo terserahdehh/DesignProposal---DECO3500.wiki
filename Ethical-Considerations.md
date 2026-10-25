@@ -1,4 +1,4 @@
-[[Home]] · [[Design Process Overview]] · [[Experience Requirements]] · [[Evaluation and Iteration]]
+[[Home]]
 
 ## Purpose and framework
 
@@ -35,18 +35,19 @@ Our prototype should let visitors distinguish demonstration effects from real co
 
 ## 4. Risks and design responses
 
-| Situation | Current protection evidenced in code | Remaining design responsibility |
-| --- | --- | --- |
-| A friend expects continuous tracking or finds someone without their awareness | /phone sharing starts explicitly; Stop sharing requests clearing; fixes expire | Implement visible per-search consent or event permissions, a watch privacy mode and a clear end to finding |
-| An inaccurate arrow sends a wearer toward a barrier or crowd | Approximate north-up label; quality/expiry checks suppress unusable guidance | Explain direct bearing versus route, test orientation and safe-path interpretation, avoid precision claims |
-| A sent state creates false reassurance | ESP-NOW/WebRTC application acknowledgements and unconfirmed states | Explain device receipt; evaluate structured human replies; show destination clearly |
-| An accidental SOS creates distress, or a wearer assumes help is dispatched | Three distinct confirmations and cancellation; peer-only prototype scope | Test ease during distress and motor limitations; state staff are not contacted; compare alternatives |
-| Colour or tactile feedback excludes an attendee | Sender names/text; web haptics on/off and reduced-motion handling | Test readability/contrast and colour differences; if adding physical haptics, provide intensity and off controls |
-| Attention moves from surroundings to the display | Short messages and a small set of controls | Observe glances, require stationary checking in tests and avoid unsafe walking tasks |
-| Pairing identity is mistaken for authentication | Companion verifies the configured hardware owner; fixed encrypted ESP-NOW pair | Self-selected browser names are unauthenticated; secure group membership is unimplemented |
-| Location persists unexpectedly after connection changes | Browser updates stop; firmware fixes expire and are not stored in flash | Explain that switching/disconnection does not confirm immediate clearing; verify Stop sharing acknowledgement |
-| Private research or credentials are exposed with a public repository | Research index already warns about de-identification; pairing key is ignored | Review raw documents, recordings, logs and Git history before public release; obtain appropriate publication consent |
-| Devices are uncomfortable, costly or discarded after one event | Small wearable concept; reuse was raised in interview research | Test fit, consider loan/return/reuse and accessible alternatives; do not claim these logistics are implemented |
+**Location privacy.** Finding friends should not turn into an expectation that everyone stays trackable. Users can start and stop sharing through the companion page. The watch does not yet let someone accept or refuse each finding request.
+
+**Misleading direction.** An arrow can look trustworthy even when the phone location is inaccurate. The band hides direction when the location is too old or uncertain, but it cannot show a safe route around barriers or through a crowd.
+
+**Misunderstood messages.** A message reaching the band does not mean the person has read it or agreed to act. Friends may still need to confirm whether they will wait, move or meet somewhere else.
+
+**SOS expectations.** Three OK presses help avoid accidental alerts, but could be difficult when someone is stressed. SOS only alerts the paired friend. It does not contact venue staff or emergency services.
+
+**Accessibility and attention.** Small controls, colours and screen brightness may work differently for different users. The interface includes text alongside colour, but the physical prototype has no vibration motor. People also need to stay aware of the crowd rather than keep watching the display while walking.
+
+**Personal data.** Research documents, location information and connection details can reveal more about someone than intended. Public documents need careful handling, and private credentials do not belong in the repository.
+
+**Comfort and reuse.** A wearable needs to be comfortable and affordable enough for people to use. Loaning or reusing devices could reduce cost and waste, but these arrangements are outside our prototype.
 
 ## 5. Responsibilities and boundaries
 
@@ -58,9 +59,11 @@ Our prototype should let visitors distinguish demonstration effects from real co
 
 ## Location and stored data
 
-The companion page sends a selected device's coordinates only after a user starts sharing. Automatic mode requests new fixes every 20 seconds while available. Both bands need independent fresh fixes; firmware expires locations after 60 seconds. Stop sharing ends browser acquisition and requests firmware clearing. If clearing is unconfirmed, the interface reports it rather than claiming removal. Switching wearer or transport and disconnecting stops updates; an existing band fix can remain until expiry.
+Location sharing starts when the user chooses it on the companion page. Each wearer needs to share their own phone's location. The band stops using a location after 60 seconds without an update.
 
-Band presets are stored in flash; companion lists persist separately per owner in browser storage. Web identities and nicknames also persist locally. These are different from transient location. Do not use sensitive personal information as demonstration message text. Pairing codes contain connection metadata and self-selected names and should be exchanged only with the intended browser peer. A production design would need authenticated membership and an explicit, reviewed data policy.
+Stopping sharing ends new updates and asks the band to clear its location. If the connection fails, the previous location may remain until it expires. Location is not saved permanently on the band. Prepared messages are saved so they remain available after restarting it.
+
+The web prototype also remembers the selected identity and message lists in the browser. These names are demonstration labels, not secure accounts. A finished product would need stronger account and group privacy controls.
 
 ## Research and public documentation
 
@@ -68,14 +71,7 @@ The source interviews include consent to recording and university-project use, b
 
 For further evaluation, explain purpose, procedures, recording, data access and withdrawal before obtaining consent. Use a safe setting, comfortable sound levels and voluntary sharing. A participant should be able to decline location or SOS tasks without penalty. Store raw notes within the agreed access scope; publish de-identified results and clearly state limitations. Avoid portraying one person's sensory preferences as representative of a whole community.
 
-## Current ethical limitations
-
-Location accuracy and radio range depend on the surrounding conditions. Per-search consent and structured wearer replies are not implemented, and device acknowledgement cannot confirm that a person has read a message. The physical bands provide no vibration feedback or emergency-service connection. These limitations affect safety, inclusion and user expectations during a demonstration or later deployment.
-
 ## References
 
 - Ethics for Designers. *Ethical Disclaimer*. https://www.ethicsfordesigners.com/ethical-disclaimer
 - Loke, L., & Matthews, B. (2020). *Scaffolding of Interaction Design Education Towards Ethical Design Thinking*. In G. Melles (Ed.), *Design Thinking in Higher Education*, pp. 165–181. https://doi.org/10.1007/978-981-15-5780-4_8
-- [Amy's evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx), [research index](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/README.md), [current firmware](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/src/main.cpp), [companion screen](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/prototype/screens/PhoneScreen.js) and [physical audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md).
-
-*This analysis describes prototype responsibilities and limitations. It does not establish formal ethics approval or production readiness.*

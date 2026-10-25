@@ -1,4 +1,4 @@
-[[Home]] · [[Experience Requirements]] · [[Evaluation and Iteration]]
+[[Home]]
 
 ## Open the experience
 
@@ -94,29 +94,3 @@ Open **Find Direction** on the band. Its arrow and quarter-ring use bearing meas
 Expired fixes, offline peers and overlapping/uncertain position estimates suppress guidance. Laptop fixes can be coarse or identical. The documented location checks used labelled demonstration coordinates; outdoor tracking with two independently moving phone users remains unverified.
 
 **Stop sharing location** stops browser updates and requests clearing the band's fix. If acknowledgement fails, clearing is unconfirmed; the last fix expires. Switching owner/transport or disconnecting stops updates, but does not guarantee immediate removal of the previous band's last fix. Development coordinates are explicitly labelled **SIMULATED LOCATION**.
-
-## Code responsibilities
-
-| File or directory | Responsibility |
-| --- | --- |
-| [prototype/App.js](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/prototype/App.js) | Entry point, /phone selection, local identity, simulator state, feedback and separate transport panels |
-| [prototype/utils/simulation.js](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/prototype/utils/simulation.js) | Navigation state machine, simulated delivery, incoming overlays, connection and proximity scenarios |
-| [prototype/screens/PhoneScreen.js](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/prototype/screens/PhoneScreen.js) | Owner-specific preset editing, acknowledged sync/load, location controls and live band status |
-| prototype/utils/browserLink.js | Real browser peer connection and signals |
-| prototype/utils/bluetooth.js | Original one-byte BLE signal peripheral contract |
-| prototype/utils/phoneBluetooth.js and bandBridge.js | Companion JSON transport over Bluetooth or local USB bridge |
-| prototype/utils/locationSharing.js and locationFix.js | Fresh device fixes, retry behaviour and input validation |
-| [hardware/src/main.cpp](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/src/main.cpp) | Physical display, completed touch gestures, presets, ESP-NOW, acknowledgements, BLE and location guidance |
-| [hardware/bridge.py](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/bridge.py) | Local USB serial-to-HTTP companion service |
-| prototype/tests and hardware/tests | Software and regression checks; physical verifiers have separate scopes |
-
-## Verification
-
-~~~bash
-npm --prefix prototype test
-npm --prefix prototype run build
-npm --prefix prototype run test:ui
-python3 -m unittest discover -s hardware/tests -v
-~~~
-
-These are repeat-validation instructions; writing this wiki did not rerun the code or access physical devices. Existing results and their limitations are summarised in [[Evaluation and Iteration]] and the [October audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md).

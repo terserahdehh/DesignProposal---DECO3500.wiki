@@ -1,10 +1,10 @@
-[[Home]] · [[Design Process Overview]] · [[Prototype and Usage Guide]] · [[Evaluation and Iteration]]
+[[Home]]
 
 ## Published exhibit materials
 
 **[Promotional website](https://deco-3500-website-promo.vercel.app/)** · [Promotional video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4) · [Usability-testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) · [A2 poster PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) · [Brochure PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf)
 
-All materials are linked from the [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) and displayed in [[Promotional Materials]].
+All materials are linked from the [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) and displayed in Promotional Materials.
 
 ## Exhibit goal
 
@@ -42,15 +42,15 @@ Our evaluations showed that information alone is not enough: friends still need 
 
 ## A2 portrait poster
 
-**Final poster:** [the A2 PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) is now attached. The one-page portrait file is approximately 420 × 594 mm. The [brochure](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf), [promotional video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4), [usability-testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [promotional website](https://deco-3500-website-promo.vercel.app/) are also linked from Home and the main README. See [[Promotional Materials]] for previews.
+**Final poster:** [the A2 PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) is now attached. The one-page portrait file is approximately 420 × 594 mm. The [brochure](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf), [promotional video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/pulseband-promo.mp4), [usability-testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [promotional website](https://deco-3500-website-promo.vercel.app/) are also linked from Home and the main README. See Promotional Materials for previews.
 
 ## Assessment deliverables
 
 The project documentation is accessible through the Wiki and the repository README:
 
-- [[Design Process Overview]] explains the research, design decisions, development, evaluation and team contributions.
-- [[Ethical Considerations]] discusses location sharing, consent, inclusion, safety and research data.
-- [[Standup and Progress Records]] documents Week 9 and Week 12 progress, tutor feedback and coordination through WhatsApp and in-class discussions.
+- Design Process Overview explains the research, design decisions, development, evaluation and team contributions.
+- Ethical Considerations discusses location sharing, consent, inclusion, safety and research data.
+- Standup and Progress Records documents Week 9 and Week 12 progress, tutor feedback and coordination through WhatsApp and in-class discussions.
 - The repository contains source code, setup and deployment instructions, research documents and promotional materials.
 
 The brief requires PDF exports of the **Design Process Overview** and **Ethical Considerations**, together with a public repository link, to be submitted on Blackboard. Repo and Wiki access must be available to teaching staff. Blackboard provides the submission deadline and upload instructions.

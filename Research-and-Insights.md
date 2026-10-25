@@ -1,4 +1,4 @@
-[[Home]] · [[Experience Requirements]] · [[Evaluation and Iteration]]
+[[Home]]
 
 ## What we wanted to understand
 
@@ -10,15 +10,15 @@ Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF
 
 | Evidence | Scope | What it contributes |
 | --- | --- | --- |
-| [Interview 1 — Amy / P1](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=1), starts on PDF page 1 | Concert attendance, communication and group coordination | Delayed messages, water-buying separation, landmarks, attention and break communication |
-| [Interview 2 — Amy / P2](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=6), starts on PDF page 6 | Festival experiences, intentional separation and wearable preferences | Planned separation, unequal coordination work, phone handling and minimal wearable actions |
-| [Interview 3 — Serafina / P3](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=11), starts on PDF page 11 | Concert/festival experiences, reception, staying together and venue information | Agreed meeting spots, difficult communication without signal, and brief access to useful event information |
-| [Interview 4 — Nayaka / P4](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=18), starts on PDF page 18 | One concertgoer's experience, including individual hearing needs | Reception, crowding, simple signage and individual haptic preferences |
-| [Interview 5 — Syifa / P5](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf#page=23), starts on PDF page 23 | Concert entry, separation, messaging, attention and sensory preferences | Different queue numbers separated friends; delayed WhatsApp messages, loud music, battery limits and crowding complicated coordination; vibration should be adjustable or disabled |
+| Interview 1 — Amy / P1 (page 1) | Concert attendance, communication and group coordination | Delayed messages, water-buying separation, landmarks, attention and break communication |
+| Interview 2 — Amy / P2 (page 6) | Festival experiences, intentional separation and wearable preferences | Planned separation, unequal coordination work, phone handling and minimal wearable actions |
+| Interview 3 — Serafina / P3 (page 11) | Concert/festival experiences, reception, staying together and venue information | Agreed meeting spots, difficult communication without signal, and brief access to useful event information |
+| Interview 4 — Nayaka / P4 (page 18) | One concertgoer's experience, including individual hearing needs | Reception, crowding, simple signage and individual haptic preferences |
+| Interview 5 — Syifa / P5 (page 23) | Concert entry, separation, messaging, attention and sensory preferences | Different queue numbers separated friends; delayed WhatsApp messages, loud music, battery limits and crowding complicated coordination; vibration should be adjustable or disabled |
 | [Google Forms survey screenshot](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/images/google-forms-survey-evidence.png) | 27 responses to a question about the greatest difficulty at concerts/music festivals; visible written-response excerpts | 48.1% selected locating or reuniting with friends; 29.6% selected communicating with friends |
 | [Usability Testing Transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf) | Three-page post-test discussion with Participants 1–5 | Useful directional guidance; sideways-movement inconsistency, subtle brightness changes and unclear proximity dots |
 | [Nayaka early concept evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Phone representation and narrated concept; two apparent respondents, speaker attribution partly inferred | Value of short messages; unclear interpretation of lights; occasional rather than constant use |
-| [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two proxy users | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
+| [Amy evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Scenario walkthrough and think-aloud interview with two users reviewing the scenarios | Reciprocity, recipients, location consent, accuracy expectations and SOS trade-offs |
 | [Nayaka research pack](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/README.md) | Linked netnography and literature | Contextual support and design principles; not a representative survey |
 
 ## Google Forms survey evidence
@@ -51,7 +51,7 @@ P2 described a relative preparing maps, tickets and schedules and then being ask
 
 ### 4. An arrow can look more accurate than it is
 
-The early evaluation required an explanation of the lights. Amy's proxy users found the central arrow clearer, but warned that an exact number could imply precise tracking and a safe walking route.
+The early evaluation required an explanation of the lights. Participants in Amy's walkthrough found the central arrow clearer, but warned that an exact number could imply precise tracking and a safe walking route.
 
 **What this means for PulseBand:** the interface combines a friend name, colour and arrow. Physical direction uses two phone locations and points relative to north. It gives an approximate bearing, not a safe route through a crowd.
 
@@ -75,12 +75,11 @@ The research pack links online discussions about [finding friends without recept
 
 ## Research limitations
 
-- This is a small qualitative sample and includes proxy users. It cannot represent all concerts, cultural contexts or accessibility needs.
+- We spoke to a small number of people, including people reviewing example scenarios. Their experiences do not represent every concert or accessibility need.
 - Interview accounts are retrospective; they do not substitute for observation in the intended use environment.
-- The early test was narrated and Amy's evaluation was a mock-up walkthrough. Neither establishes unassisted physical task performance.
+- The early test was narrated and Amy's evaluation was a mock-up walkthrough. These sessions explored how people understood the screens, rather than how they used the physical bands on their own.
 - The Google Forms screenshot records 27 responses and the two labelled percentages above. It includes selected written responses, but not the full response export, recruitment method or collection date. This is contextual survey evidence rather than prototype task-performance data.
 - Further research should observe two-person coordination, message interpretation, consent and recovery when direction or communication fails.
 
-[[Experience Requirements]] maps these findings to design priorities, current implementation and acceptance criteria.
 
 *Interview page numbers refer to the combined five-interview PDF.*
