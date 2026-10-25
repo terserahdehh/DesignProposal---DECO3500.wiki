@@ -39,7 +39,7 @@ By Week 12, the project had progressed from the browser simulation to a physical
 
 The bands had no built-in GPS or magnetometer. Distance and north-referenced direction were approximate and depended on the supplied coordinates and their reported accuracy. This limited the precision of friend-finding, particularly at short distances, and did not establish reliable tracking in a concert crowd.
 
-The team also had a promotional website, brochure, poster and video materials. Serafina and Syifa created the promotional website and poster. Amy created the brochure. Amy and Serafina worked on the video, with Serafina handling editing. Nayaka mainly handled coding, hardware integration and deployment, with Serafina and Syifa assisting with hardware and coding.
+The team also had a promotional website, brochure, poster and video materials. Serafina and Syifa created the promotional website and poster. Amy created the brochure. Amy created the video, and Serafina edited it. Nayaka mainly handled coding, hardware integration and deployment, with Serafina and Syifa assisting with hardware and coding.
 
 See [[Prototype and Usage Guide]] for the implemented scope and [[Promotional Materials]] for the published artefacts.
 
@@ -73,7 +73,7 @@ The team confirmed the following division of work. Responsibilities overlapped, 
 
 | Team member | Contributions |
 | --- | --- |
-| Amy | Interviews 1 and 2; proxy evaluation; brochure; video work. After Week 9, Amy focused on the video. |
+| Amy | Interviews 1 and 2; proxy evaluation; brochure; video creation. After Week 9, Amy focused on the video. |
 | Andhika Nayaka | Interview 4, research synthesis and early feedback; main responsibility for hardware, coding, technical integration and deployment. |
-| Serafina | Interview 3; assistance with hardware and coding; promotional website and poster with Syifa; video work with Amy and video editing. |
+| Serafina | Interview 3; assistance with hardware and coding; promotional website and poster with Syifa; video editing. |
 | Syifa Ananda | Assistance with hardware and coding; promotional website and poster with Serafina. |
