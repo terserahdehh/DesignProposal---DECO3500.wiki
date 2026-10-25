@@ -45,3 +45,9 @@ Our tests showed why all three matter. A message can arrive without making the n
 ## Current limits
 
 The physical prototype connects two bands. Larger groups are only simulated in the web version. The bands have no built-in GPS, compass or vibration motor, and they do not provide indoor positioning or walking routes.
+
+## Framework and validation traceability
+
+[The repository's framework application](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/PROTOTYPE-SCOPE.md) explicitly connects communication, coordination, collaboration, time/place and location to the prototype. It cites Ellis, Gibbs and Rein (1991), and distinguishes device acknowledgement from social agreement. This is the current analytical account; its publication date does not establish when historical requirements were first written.
+
+Current acceptance questions are whether an unfamiliar wearer can select the intended recipient, cancel an unwanted action, recognise stale/uncertain guidance, interpret north up and identify SOS as a paired-friend alert. Automated browser tests cover state and protocol handling. They do not establish unassisted use or successful coordination by people; those remain human evaluation questions. [[Submission and Checklist]] maps the assessment requirements to retained evidence and remaining tasks.
