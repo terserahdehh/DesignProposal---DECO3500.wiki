@@ -1,10 +1,12 @@
-[[Home]]
+# Ethical Considerations
+
+**PulseBand · Team 16 · DECO3500**
 
 ## Purpose and framework
 
 We want PulseBand to help friends stay connected without making anyone feel they have to be tracked. The design also needs to be clear about its limits: an approximate arrow is not a safe walking route, and an SOS to a friend does not contact emergency services.
 
-For this analysis, we use the **Ethical Disclaimer** tool from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer). It helps us look at the context, who could be affected, what might go wrong and our responsibilities as designers.
+For this analysis, we use the **Ethical Disclaimer** tool (Ethics for Designers, n.d.). Its five steps consider the current situation, stakeholders, intentions, unethical situations and the responsibilities designers accept. The sections below apply those steps to our own prototype, rather than treating a disclaimer as permission to transfer harm to users.
 
 Loke and Matthews' (2020) *Scaffolding of Interaction Design Education Towards Ethical Design Thinking* treats ethics and values as part of interaction design education. Its [published abstract](https://doi.org/10.1007/978-981-15-5780-4_8) supports integrating value-sensitive reflection into design. We use the Ethical Disclaimer to structure our analysis of stakeholders, risks and design responsibilities.
 
@@ -71,7 +73,30 @@ The source interviews include consent to recording and university-project use, b
 
 For further evaluation, explain purpose, procedures, recording, data access and withdrawal before obtaining consent. Use a safe setting, comfortable sound levels and voluntary sharing. A participant should be able to decline location or SOS tasks without penalty. Store raw notes within the agreed access scope; publish de-identified results and clearly state limitations. Avoid portraying one person's sensory preferences as representative of a whole community.
 
+## Priorities and evidence needed
+
+The following priorities are our design judgement, not measured risk probabilities. Existing controls reduce particular risks; no row implies the remaining risk has been eliminated.
+
+| Risk and priority | Current response | Remaining responsibility and acceptance evidence |
+| --- | --- | --- |
+| Coercive tracking — high | Sharing starts and stops on the companion; fixes expire. | Per-request refusal on the watch is absent. Team must evaluate whether a wearer can decline without social pressure; do not describe browser permission as ongoing social consent. |
+| Misleading guidance — high | Stale/uncertain fixes suppress the arrow; north reference is explained. | Team must test whether unfamiliar users recognise uncertainty and avoid treating an arrow as a safe route. Retain agreed meeting points as a fallback. |
+| False confidence in SOS — high | Three confirmations, cancellation before sending, peer-only destination. | Test confirmation effort and recipient interpretation under safe simulated stress. Do not advertise an emergency response guarantee. |
+| Public research exposure — high | Wiki summaries use participant labels. | Team must review identifiable source documents and faces/voices in videos, and verify permission for public publication. Recording consent alone is insufficient; public Git history may retain earlier versions. |
+| Exclusion through colour or touch — medium | Names and text supplement colour; menu remains short. | Observe low-vision, colour-vision and motor-access needs with consenting participants. Physical vibration is absent, so do not claim an evaluated haptic or universally accessible experience. |
+| Notification burden and ambiguous intentions — medium | Editable messages and sender identity provide context. | Test mutually understood messages and the ability to ignore or decline; dedicated replies remain future work. |
+| Comfort, cost and waste — medium | Prototype can be reused for demonstrations. | Team must evaluate fit, safe handling, cleaning, maintenance and eventual disposal before wider deployment. No lifecycle or affordability study has been completed. |
+
+## Evaluation and accountability
+
+Before a further study, explain which functions are real and which are simulated, who can access recordings, whether any material will be public, and how a participant can stop or withdraw within the agreed study procedure. Separate participation, recording and public-release choices. Do not require location sharing to participate in interface testing. A stationary, supervised task can assess interpretation without asking people to follow uncertain cues through a crowd.
+
+For each task, record the consent conditions, observed misunderstanding, control used and unresolved consequence. Useful acceptance evidence would show a wearer stopping sharing, both friends interpreting an acknowledgement correctly, and a visitor identifying SOS as a peer alert. These are proposed criteria for the next evaluation, not outcomes already demonstrated with participants. All four team members share responsibility for reviewing public evidence and explaining limits at the exhibit; coding ownership does not transfer that obligation to one person.
+
+This assessment is a living design document. The move from simulation to phone-derived location made privacy, uncertainty and device acknowledgement more concrete. Adding larger groups, account identity, venue integration or stronger location technology would require another stakeholder and data-flow review. Loke and Matthews (2020) provide the broader educational argument for making values explicit throughout design; our particular controls and priorities are our application to PulseBand.
+
 ## References
 
-- Ethics for Designers. *Ethical Disclaimer*. https://www.ethicsfordesigners.com/ethical-disclaimer
-- Loke, L., & Matthews, B. (2020). *Scaffolding of Interaction Design Education Towards Ethical Design Thinking*. In G. Melles (Ed.), *Design Thinking in Higher Education*, pp. 165–181. https://doi.org/10.1007/978-981-15-5780-4_8
+Ethics for Designers. (n.d.). *Ethical disclaimer*. https://www.ethicsfordesigners.com/ethical-disclaimer
+
+Loke, L., & Matthews, B. (2020). Scaffolding of interaction design education towards ethical design thinking. In G. Melles (Ed.), *Design thinking in higher education: Interdisciplinary encounters* (pp. 165–181). Springer. https://doi.org/10.1007/978-981-15-5780-4_8
