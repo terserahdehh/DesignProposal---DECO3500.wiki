@@ -25,7 +25,7 @@ Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF
 
 ![Original Google Forms screenshot showing 27 responses: 48.1% selected locating or reuniting with friends, and 29.6% selected communicating with friends; visible written responses describe reception, noise and crowding](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/research-findings/team/images/google-forms-survey-evidence.png)
 
-The supplied screenshot shows **27 responses**. **48.1%** selected locating or reuniting with friends as their greatest difficulty, while **29.6%** selected communicating with friends. These findings support the focus on reconnection and quick signals.
+The survey screenshot shows **27 responses**. **48.1%** selected locating or reuniting with friends as their greatest difficulty, while **29.6%** selected communicating with friends. These findings support the focus on reconnection and quick signals.
 
 The visible written responses describe poor reception, difficulty contacting a separated friend, loud music and crowded venues. Only the two percentages explicitly labelled in the screenshot are reported here. The original screenshot is preserved unchanged in the repository.
 
@@ -71,16 +71,16 @@ P2 wanted optional use, clear sharing controls and reasonable cost. Amy's evalua
 
 Turchet, West and Wanderley's [musical haptic wearable research](https://doi.org/10.1007/s00779-020-01395-2), also [summarised by their laboratory](https://www.idmil.org/publication/touching-the-audience-musical-haptic-wearables-for-augmented-and-participatory-live-music-performances/), reports concert experiments in which appreciation of vibration varied. This supports investigating personalisation and adaptation. It does **not** establish that PulseBand's messages, direction or accessibility are effective; the devices and tasks differ.
 
-The research pack links online discussions about [finding friends without reception](https://www.reddit.com/r/aves/comments/11ewu0u/finding_people_at_raves_when_theres_no_cell/) and [phone use during coordination](https://www.reddit.com/r/aves/comments/1pglwa1/unpopular_opinion_i_hate_having_to_spend_so_much/). Treat these as examples of community concerns, with dates and context checked before using them as evidence. They do not establish how common the problems are.
+The research pack links online discussions about [finding friends without reception](https://www.reddit.com/r/aves/comments/11ewu0u/finding_people_at_raves_when_theres_no_cell/) and [phone use during coordination](https://www.reddit.com/r/aves/comments/1pglwa1/unpopular_opinion_i_hate_having_to_spend_so_much/). These discussions illustrate community concerns; they do not establish how common the problems are.
 
 ## Limits and next research
 
 - This is a small qualitative sample and includes proxy users. It cannot represent all concerts, cultural contexts or accessibility needs.
 - Interview accounts are retrospective; they do not substitute for observation in the intended use environment.
 - The early test was narrated and Amy's evaluation was a mock-up walkthrough. Neither establishes unassisted physical task performance.
-- The supplied Google Forms screenshot establishes 27 responses and the two labelled percentages above. It shows only some written responses; the full response export, recruitment method and collection date were not supplied. This is contextual survey evidence rather than prototype task-performance data.
+- The Google Forms screenshot records 27 responses and the two labelled percentages above. It includes selected written responses, but not the full response export, recruitment method or collection date. This is contextual survey evidence rather than prototype task-performance data.
 - Further research should observe two-person coordination, message interpretation, consent and recovery when direction or communication fails.
 
-Use [[Experience Requirements]] to trace these findings into the design. Add de-identified contextual photos and a genuine affinity-map artefact if available; the theme summary above does not claim a team workshop took place.
+[[Experience Requirements]] maps these findings to design priorities, current implementation and acceptance criteria.
 
-*Interview sources consolidated and the supplied survey screenshot added on 19 October 2026. PDF page numbers refer to the combined interview document.*
+*Interview page numbers refer to the combined five-interview PDF.*

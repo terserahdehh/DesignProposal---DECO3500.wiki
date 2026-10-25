@@ -49,6 +49,6 @@ Introduces the PulseBand concept and wearable experience.
 | [previews/](https://github.com/terserahdehh/DesignProposal---DECO3500/tree/main/promotional-materials/previews) | Every PDF page rendered as a JPEG, plus video stills |
 | [images/](https://github.com/terserahdehh/DesignProposal---DECO3500/tree/main/promotional-materials/images) | Project banner and the pair visual from the promotional website |
 
-The supplied originals were added on **19 October 2026** with consistent filenames and their contents preserved. Durations are rounded to the nearest second. Use the PDFs for full-resolution reading and printing.
+The original files are preserved in the repository. Durations are rounded to the nearest second; the PDFs provide full-resolution reading and printing.
 
 The materials present the intended experience; use [[Prototype and Usage Guide]] for implemented functionality and the distinction between the simulator and physical pair.

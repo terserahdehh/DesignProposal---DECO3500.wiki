@@ -33,7 +33,7 @@ Loud music makes conversation difficult. Moving crowds separate friends. Weak re
 
 **[Read the A2 poster PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf)** · **[Read the brochure PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-brochure.pdf)** · [See every preview and download](Promotional-Materials)
 
-All four supplied files are stored in the repository's [promotional-materials folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md). The [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) also displays the poster, both brochure pages and video thumbnails.
+Both videos, the poster and the brochure are stored in the repository's [promotional-materials folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md). The [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) also displays the poster, both brochure pages and video thumbnails.
 
 ## Research interviews
 
@@ -56,7 +56,7 @@ The [original survey screenshot](Research-and-Insights#google-forms-survey-evide
 | [[Evaluation and Iteration]] | Five-participant testing summary, earlier evaluations and engineering checks |
 | [[Promotional Materials]] | Website, videos, poster, brochure and previews |
 | [[Ethical Considerations]] | Location, consent, inclusion, safety and research data |
-| [[Standup and Progress Records]] | Dated evidence snapshots and genuine meeting records |
+| [[Standup and Progress Records]] | Week 9 and Week 12 progress, tutor feedback and team contributions |
 | [[Tradeshow and Submission]] | Visitor interaction, pitch and submission preparation |
 
 ## Prototype scope
@@ -74,4 +74,4 @@ The current physical SOS uses **three separate OK confirmations** and sends to t
 - Syifa Ananda Widyati
 - Nguyen Minh Thao Vy
 
-*Updated 19 October 2026 with the supplied promotional materials. Assessment preparation and remaining evidence tasks are tracked in [[Tradeshow and Submission]].*
+*See [[Tradeshow and Submission]] for the visitor scenario and assessment deliverables.*

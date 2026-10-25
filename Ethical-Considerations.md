@@ -4,9 +4,9 @@
 
 PulseBand's ethical aim is to help friends communicate and reconnect while preserving each person's autonomy and attention. A useful wearable should not make continuous tracking a social obligation, imply that an uncertain arrow is safe navigation, or encourage reliance on an unverified emergency response.
 
-This page applies the **Ethical Disclaimer** tool from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer): describe context, identify affected stakeholders, make intentions explicit, imagine harmful situations and allocate design responsibilities. It is a living analysis to revisit after evaluation and exhibit preparation. The structure follows the tool; the risk judgments below are our application to PulseBand. No team workshop or stakeholder agreement is claimed.
+This page applies the **Ethical Disclaimer** tool from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer): describe context, identify affected stakeholders, make intentions explicit, imagine harmful situations and allocate design responsibilities. The risk judgments below apply the tool to our prototype and research findings.
 
-Loke and Matthews' (2020) *Scaffolding of Interaction Design Education Towards Ethical Design Thinking* treats ethics and values as part of interaction design education. Its [published abstract](https://doi.org/10.1007/978-981-15-5780-4_8) supports integrating value-sensitive reflection into design. The accessible Ethical Disclaimer is the operational framework used here; this page does not claim to reproduce the chapter's full six-competency framework.
+Loke and Matthews' (2020) *Scaffolding of Interaction Design Education Towards Ethical Design Thinking* treats ethics and values as part of interaction design education. Its [published abstract](https://doi.org/10.1007/978-981-15-5780-4_8) supports integrating value-sensitive reflection into design. We use the Ethical Disclaimer to structure our analysis of stakeholders, risks and design responsibilities.
 
 ## 1. Current situation
 
@@ -64,17 +64,13 @@ Band presets are stored in flash; companion lists persist separately per owner i
 
 ## Research and public documentation
 
-The source interviews include consent to recording and university-project use, but that does not by itself establish consent to identifiable public publication. This wiki uses participant codes and summarises findings. The [combined interview PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf) and retained evaluation document contain participant details and must be reviewed before the repository is made public. Recordings, precise test locations, private credentials and raw Bluetooth/session logs should not be included in public artefacts.
+The source interviews include consent to recording and university-project use, but that does not by itself establish consent to identifiable public publication. This wiki uses participant codes and summarises findings. The [combined interview PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf) and retained evaluation document contain participant details, so publication raises privacy and consent considerations beyond participation in the study. Recordings, precise test locations, private credentials and raw Bluetooth/session logs should not be included in public artefacts.
 
 For further evaluation, explain purpose, procedures, recording, data access and withdrawal before obtaining consent. Use a safe setting, comfortable sound levels and voluntary sharing. A participant should be able to decline location or SOS tasks without penalty. Store raw notes within the agreed access scope; publish de-identified results and clearly state limitations. Avoid portraying one person's sensory preferences as representative of a whole community.
 
-## Review before exhibit and submission
+## Current ethical limitations
 
-1. Test understanding of north-up guidance, uncertainty, peer receipt and SOS destination.
-2. Verify location stop/expiry and peer disconnection on the actual demonstration setup.
-3. Record unimplemented consent/reply controls visibly rather than presenting them as delivered.
-4. Review participant data, credentials, screenshots and history before changing repository visibility.
-5. Revisit this analysis after user evaluation, with dated changes and reasons.
+Location accuracy and radio range depend on the surrounding conditions. Per-search consent and structured wearer replies are not implemented, and device acknowledgement cannot confirm that a person has read a message. The physical bands provide no vibration feedback or emergency-service connection. These limitations affect safety, inclusion and user expectations during a demonstration or later deployment.
 
 ## References
 
@@ -82,4 +78,4 @@ For further evaluation, explain purpose, procedures, recording, data access and 
 - Loke, L., & Matthews, B. (2020). *Scaffolding of Interaction Design Education Towards Ethical Design Thinking*. In G. Melles (Ed.), *Design Thinking in Higher Education*, pp. 165–181. https://doi.org/10.1007/978-981-15-5780-4_8
 - [Amy's evaluation](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx), [research index](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/README.md), [current firmware](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/src/main.cpp), [companion screen](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/prototype/screens/PhoneScreen.js) and [physical audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md).
 
-*Analysis compiled on 13 October 2026. It describes the present implementation and proposed responsibilities; it is not a claim of formal ethics approval or production readiness.*
+*This analysis describes prototype responsibilities and limitations. It does not establish formal ethics approval or production readiness.*

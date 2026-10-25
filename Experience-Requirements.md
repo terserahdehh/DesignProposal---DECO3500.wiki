@@ -23,7 +23,7 @@ All interview references use the [combined Interview Transcripts PDF](https://gi
 | R11 | Explain connectivity honestly | Reception findings; early evaluation | ESP-NOW for bands; BLE for phone configuration; WebRTC for browsers | Users distinguish band radio range from internet availability and recover after disconnection |
 | R12 | Prevent accidental SOS and explain its destination | Amy finding 9 | Three separate OK confirmations and cancellation; peer alert only | Cancel without sending, then intentionally send; recipient identifies peer alert scope |
 
-**Must demonstrate at the exhibit:** R1–R6, R8, R10–R12 within the current scope. R7 and R9 have important unimplemented parts that must remain explicit. Assessment priority does not remove these ethical concerns.
+**Exhibit scope:** R1–R6, R8 and R10–R12 describe the core demonstration. R7 is partially implemented through location start/stop controls; per-search consent and structured replies are absent. R9 includes web feedback, while physical vibration is outside the current build.
 
 ## Core scenarios
 
@@ -45,10 +45,10 @@ We use communication, coordination and cooperation as design lenses, together wi
 | Space | Friends distributed within one venue; obstacles and crowds affect movement | Can an approximate direct bearing be interpreted safely? |
 | Time | Short asynchronous signals; near-real-time phone updates with expiry | What happens when a message or position is delayed? |
 
-This table is an explicit analytical mapping for the project, not a claim that the code implements a full location framework. Attach the course's exact framework citation when finalising the theory discussion.
+This mapping connects the social interaction to physical location and time. It explains our design reasoning; the implemented features and boundaries are described below.
 
 ## Scope boundaries
 
 The physical firmware recognises Nayaka and Syifa as one configured pair. Four-person registration, arbitrary friend groups, venue routing, indoor localisation, wrist-relative direction, haptic motors, music synchronisation and emergency-service integration are outside its implemented scope. The web simulator can represent a larger group, but simulated results do not establish group radio performance.
 
-Requirements should be updated after actual user tests. Record the evidence, changed requirement and reason in [[Evaluation and Iteration]]. The team coordinates through WhatsApp and in-class discussions.
+[[Evaluation and Iteration]] connects evaluation findings to the current design and future improvements. The team coordinates through WhatsApp and in-class discussions.

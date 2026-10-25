@@ -2,24 +2,20 @@
 
 ## Interview collection update
 
-**Record type:** documentation update from the supplied combined interview document, not a meeting record.
-
 - All five interviews are now in one [26-page Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf).
 - The individual interview documents, separate transcript and separate analysis file have been replaced by the combined PDF.
 - README and wiki source links now use the combined document.
 
 ## Materials update
 
-**Record type:** documentation update from the supplied final artefacts, not a meeting record.
-
 - The [promotional website](https://deco-3500-website-promo.vercel.app/), promotional video, usability-testing video, A2 poster and brochure are now linked from the [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) and [[Promotional Materials]].
-- The supplied original videos and PDFs are stored in [promotional-materials/](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md), with image previews for browsing.
-- The [testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) records the website's five-participant claim and the reported direction/proximity findings, while identifying missing session details.
+- The original videos and PDFs are stored in [promotional-materials/](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md), with image previews for browsing.
+- The [testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) summarises the five-participant friend-finding feedback and the limits of the available session records.
 - The wiki has a refreshed Home, navigation sidebar and updated final-material links. Project progress and team contributions are recorded below.
 
 ## Team coordination
 
-The team coordinated through WhatsApp and discussions in class. The following Week 9 and Week 12 summaries were reconstructed from the team's recollection and the supplied Week 9 presentation.
+The team coordinated through WhatsApp and discussions in class. The following Week 9 and Week 12 summaries were reconstructed from the team's recollection and the Week 9 presentation.
 
 ## Week 9 progress presentation
 
@@ -55,7 +51,7 @@ See [[Prototype and Usage Guide]] for the implemented scope and [[Promotional Ma
 | Evaluation | Early concept/proxy walkthroughs, later usability materials, software tests and physical engineering checks are documented in [[Evaluation and Iteration]]. |
 | Ethics | [[Ethical Considerations]] discusses location sharing, consent, inclusion, safety and research data. |
 | Promotional materials | The promotional website, poster, brochure and videos are linked in [[Promotional Materials]]. |
-| Submission | Wiki navigation and supporting materials are available; PDF export and Blackboard submission must be checked separately. |
+| Submission | Wiki navigation and supporting materials are available; the Wiki does not record PDF export or Blackboard submission status. |
 
 ## What changed according to repository evidence
 

@@ -91,7 +91,7 @@ Choose **Share location once** or **Keep location updated**. Bluetooth connectio
 
 Open **Find Direction** on the band. Its arrow and quarter-ring use bearing measured clockwise from north, with approximation and position uncertainty displayed. Use a phone compass to orient yourself. The quarter-ring is the other friend's colour and becomes brighter when closer. It is a direct bearing, not a walking route. Stop to check it and use venue signage and safe paths.
 
-Expired fixes, offline peers and overlapping/uncertain position estimates suppress guidance. Laptop fixes can be coarse or identical. Real outdoor two-phone movement has not been established by the reviewed audit. Do not present a successful demo-coordinate test as real GPS validation.
+Expired fixes, offline peers and overlapping/uncertain position estimates suppress guidance. Laptop fixes can be coarse or identical. The documented location checks used labelled demonstration coordinates; outdoor tracking with two independently moving phone users remains unverified.
 
 **Stop sharing location** stops browser updates and requests clearing the band's fix. If acknowledgement fails, clearing is unconfirmed; the last fix expires. Switching owner/transport or disconnecting stops updates, but does not guarantee immediate removal of the previous band's last fix. Development coordinates are explicitly labelled **SIMULATED LOCATION**.
 

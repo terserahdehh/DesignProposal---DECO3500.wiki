@@ -8,11 +8,11 @@ User evaluation and engineering verification answer different questions. A relia
 | --- | --- | --- | --- |
 | Nayaka's early concept feedback | [Usability Test 01](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md) | Relevance, appeal and unclear light metaphor | Narrated phone representation; two apparent respondents; uncertain speaker attribution; no independent task test |
 | Amy's proxy walkthrough | [Evaluation_Amy.docx](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/Evaluation_Amy.docx) | Expected interaction, recipient ambiguity, coordination, privacy and perceived navigation risk | Two proxy users; screens explained in sequence; not functional hardware evaluation |
-| Later friend-finding/proximity testing | [Transcript PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf), [supplied video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4), [poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) and [website](https://deco-3500-website-promo.vercel.app/#testing) | Post-test transcript identifies Participants 1–5; qualitative feedback on direction, brightness and redundant indicators | Post-test discussion and edited video; full task protocol, session date, prototype version and individual task results not supplied |
+| Later friend-finding/proximity testing | [Transcript PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf), [testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4), [poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) and [website](https://deco-3500-website-promo.vercel.app/#testing) | Post-test transcript identifies Participants 1–5; qualitative feedback on direction, brightness and redundant indicators | Post-test discussion and edited video; the records omit the full task protocol, session date, prototype version and individual task results |
 | Software and production-export checks | [12 October audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md) | Implementation and regression behavior under stated test conditions | Browser hardware/location responses in the software run were doubles |
 | Physical pair follow-up | Same audit and [hardware guide](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/README.md) | ESP-NOW messages, persistence, acknowledgement, touch and generated display behavior | Location checks used labelled demo coordinates; not crowded-venue or outdoor two-phone GPS validation |
 
-Amy's source describes P1 as a regular concertgoer familiar with smartwatches and P2 as an occasional attendee with less compass experience. The purpose was to explore interpretation, not to establish representative usability scores. No task-completion percentages or averages are invented here.
+Amy's source describes P1 as a regular concertgoer familiar with smartwatches and P2 as an occasional attendee with less compass experience. The purpose was to explore interpretation, not to establish representative usability scores. The results are qualitative; the records do not provide task-completion rates or average timings.
 
 ## Later testing — direction, proximity and simplicity
 
@@ -20,7 +20,7 @@ Amy's source describes P1 as a regular concertgoer familiar with smartwatches an
 
 The transcript records a post-test group discussion with speakers labelled **Participants 1–5**. It documents the participants’ feedback and the interviewer’s follow-up questions about direction, light brightness and proximity dots.
 
-The materials supplied on 19 October 2026 provide a later evidence set than the early narrated concept and proxy walkthroughs. The [promotional website](https://deco-3500-website-promo.vercel.app/#testing) reports **five participants** testing friend-finding and proximity interactions. The [edited video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [A2 poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) are now stored in the repository.
+The later friend-finding evaluation extends the early concept feedback and proxy walkthroughs. The [promotional website](https://deco-3500-website-promo.vercel.app/#testing) reports **five participants** testing friend-finding and proximity interactions. The [edited video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4) and [A2 poster](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/documents/pulseband-a2-poster.pdf) are now stored in the repository.
 
 | Reported observation | Refinement direction |
 | --- | --- |
@@ -51,15 +51,15 @@ These are research-to-design relationships. A current feature matching an earlie
 
 The October audit reports corrections to stale Bluetooth guidance, repeated popup sequences, location input validation, location updates after disconnection, conflicting owner identity and the deployed /phone route. The physical follow-up found unwanted touch actions from raw contact reports; the firmware now dispatches completed SingleClick release gestures and de-duplicates them. The report records confirmed finger response and an unchanged touch count during hands-off expiry testing.
 
-The audit's software section reports **95 Node tests, 25 Python tests and 8 production-export browser tests**, plus native geometry/touch tests and a successful Expo export. Those are that report's counts at that point in development, not a fresh run during wiki creation.
+The audit's software section reports **95 Node tests, 25 Python tests and 8 production-export browser tests**, plus native geometry/touch tests and a successful Expo export. Those are that report's counts at that point in development, not current test-suite totals.
 
 Its physical follow-up reports **7 directional arc checks**, **26 display checks** with 24 framebuffer captures, and the full **13-check USB/ESP-NOW pair run**, including reset persistence, bidirectional messages, SOS and 60-second location expiry. Live companion checks on localhost and Vercel used the physical pair. Earlier browser BLE protocol checks are described in the hardware guide with separate scopes.
 
-The audit identifies reports and screenshots in ignored local hardware/artifacts paths. They are not automatically accessible to teaching staff through GitHub. Publish a de-identified, credential-free selection of actual reports and images before submission; do not treat a README link to an ignored path as attached evidence.
+The audit describes reports and screenshots stored locally in ignored hardware/artifacts paths. Those files are not included in the public repository; the linked audit records the procedures and results.
 
-## Proposed next meaningful user evaluation
+## Future evaluation
 
-**Status: proposed follow-up beyond the supplied friend-finding video and post-test transcript.** Recruit two attendees or relevant proxies outside the team and test their interaction together. Obtain consent, explain prototype scope and let them withdraw. Start with a quiet setting; add contextual noise only at a comfortable, participant-agreed level. Use safe stationary or unobstructed movement tasks.
+A future two-person study would examine the complete interaction beyond the existing friend-finding feedback: preparing a message, interpreting it, agreeing who moves and recovering when location fails. The proposed setting is quiet and unobstructed, with voluntary participation, informed consent and the option to withdraw.
 
 | Task | Observe and record |
 | --- | --- |
@@ -71,6 +71,6 @@ The audit identifies reports and screenshots in ignored local hardware/artifacts
 | Stop sharing location | Whether the control is found and the outcome understood |
 | Cancel SOS, then intentionally trigger peer SOS | Accidental activation, confirmation effort and belief about staff contact |
 
-Capture task completion, assistance, time, errors, notable hesitations and brief de-identified quotes. Record both sender and recipient interpretations; do not score a message as understood merely because it reached a device. Ask about comfort, visibility, optional sharing and whether setup places work on one person.
+The proposed measures are task completion, assistance, time, errors and both users' interpretations. Comfort, visibility, voluntary sharing and the distribution of setup work are also relevant. Device receipt alone would not count as successful human communication.
 
-After the session, add its actual date, participant codes, prototype version, method, results, analysis, limitations and resulting changes. If a task fails because the prototype lacks consent/reply controls, record that limitation rather than pretending users exercised them. Update the requirements and ethical analysis accordingly.
+This is a future study design, not a completed evaluation. Per-search consent and structured reply controls are not implemented, so their usability has not been tested.
