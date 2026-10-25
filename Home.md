@@ -41,6 +41,10 @@ Loud music makes conversation difficult. Moving crowds separate friends. Weak re
 
 Both videos, the poster and the brochure are stored in the repository's [promotional-materials folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md). The [main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md) also displays the poster, both brochure pages and video thumbnails.
 
+## Exhibition and framework
+
+[[Exhibition]] shows the supplied exhibit setup and group photographs. [[Design Frameworks]] explains the social-wearables framework and its relationship to PulseBand, with the source image and research citations. Both the framework image and exhibition photographs are included in the submission PDF.
+
 ## Research interviews
 
 **[Read all interview transcripts (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)** · 5 interviews · 26 pages

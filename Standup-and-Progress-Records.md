@@ -40,3 +40,7 @@ This is how we divided the work. Some tasks overlapped, and we helped each other
 | Andhika Nayaka | Interview 4, interview analysis, online research, secondary research and early feedback; main responsibility for hardware, coding, technical integration and deployment. |
 | Serafina | Interview 3, interview analysis, online research, secondary research and early concept user testing; assistance with hardware and coding; promotional website and poster with Syifa; video editing. |
 | Syifa Ananda | Interview 5, interview analysis, online research, secondary research and an early concept walkthrough; assistance with hardware and coding; promotional website and poster with Serafina. |
+
+## Supplied exhibition photographs
+
+[[Exhibition]] now retains the team-supplied setup and group photographs. They show the poster, brochures, promotional website, companion interface and physical boards presented together. The images add visual evidence to the Week 12 account above, without establishing an exact event date, assessed pitch quality or individual speaking contributions. Screenshot creation on 25 October 2026 is recorded as provenance, not as the exhibition date.

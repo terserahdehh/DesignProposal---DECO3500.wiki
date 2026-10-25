@@ -51,3 +51,7 @@ The physical prototype connects two bands. Larger groups are only simulated in t
 [The repository's framework application](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/docs/PROTOTYPE-SCOPE.md) explicitly connects communication, coordination, collaboration, time/place and location to the prototype. It cites Ellis, Gibbs and Rein (1991), and distinguishes device acknowledgement from social agreement. This is the current analytical account; its publication date does not establish when historical requirements were first written.
 
 Current acceptance questions are whether an unfamiliar wearer can select the intended recipient, cancel an unwanted action, recognise stale/uncertain guidance, interpret north up and identify SOS as a paired-friend alert. Automated browser tests cover state and protocol handling. They do not establish unassisted use or successful coordination by people; those remain human evaluation questions.
+
+## Social-wearables framework
+
+[[Design Frameworks]] maps Dagan et al.'s input, intentionality and output-perception questions to the current design. Deliberate message confirmation, opt-in ongoing location updates, visible sender/recipient labels, potential bystander visibility and the missing per-request refusal are considered together. [[Design Process Overview]] includes the credited framework image and relevant research citations.

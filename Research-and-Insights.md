@@ -115,3 +115,7 @@ The research pack links online discussions about [finding friends without recept
 *Interview page numbers refer to the combined five-interview PDF.*
 
 [Survey response totals](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/survey-results.csv)
+
+## Additional literature and framework synthesis
+
+[The literature synthesis](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/literature-and-frameworks.md) connects Lindström and Pettersson (2010) on festival re-planning/shareability, Larsen et al. (2013) on Bluetooth-observed festival mobility and Dagan et al. (2019) on social wearables. [[Design Frameworks]] shows the supplied framework image and maps its questions to current prototype behaviour. These sources contextualise and critique the design rather than stand in for PulseBand user results.

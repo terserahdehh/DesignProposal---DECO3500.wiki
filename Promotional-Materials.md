@@ -54,3 +54,7 @@ Introduces the PulseBand concept and wearable experience.
 The original files are preserved in the repository. Durations are rounded to the nearest second; the PDFs provide full-resolution reading and printing.
 
 The materials introduce the concept. Some features shown belong to the web simulation; the physical prototype connects two bands.
+
+## Exhibition photographs
+
+[[Exhibition]] displays the team-supplied setup and group photographs. [Original supplied screenshots and provenance](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/exhibition/README.md) are retained with the other promotional materials. Both images are included in the submission PDF.
