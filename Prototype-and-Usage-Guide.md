@@ -30,7 +30,7 @@ Open the local URL printed by Expo. The hardware guide uses **http://localhost:8
 
 ### Original wearable simulation
 
-Choose Nayaka, Amy, Nala or Syifa. OK opens the band menu; Back/Next browse options and friends. Find Friend opens a simulated finding screen. Use the separate prototype controls to simulate walking, direction changes, weak connection, incoming messages, disconnected friends and low battery. These controls do not drive the physical bands.
+Choose your wearer identity on the selection screen. OK opens the band menu; Back/Next browse options and friends. Find Friend opens a simulated finding screen. Use the separate prototype controls to simulate walking, direction changes, weak connection, incoming messages, disconnected friends and low battery. These controls do not drive the physical bands.
 
 For a quick signal, choose the message and confirm with OK. The result shows the simulated connected recipients. To demonstrate SOS, open the red triangle and press OK three separate times; Back or Next cancels. ArrowLeft, ArrowRight and Enter also operate band navigation when a form/control is not focused.
 

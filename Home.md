@@ -70,7 +70,7 @@ The current physical SOS uses **three separate OK confirmations** and sends to t
 **DECO3500 · Social & Mobile Computing · The University of Queensland · 2026**
 
 - Andhika Nayaka Arya Wibowo
-- Serafina Nala Putri Setiawan
+- Serafina
 - Syifa Ananda Widyati
 - Nguyen Minh Thao Vy
 

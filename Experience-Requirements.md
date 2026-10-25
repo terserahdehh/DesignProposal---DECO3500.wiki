@@ -4,11 +4,9 @@
 
 Help friends exchange essential intentions and reconnect during concerts and festivals when speech, phone handling or venue internet are inconvenient, while preserving attention, autonomy and awareness of the physical environment.
 
-This is a **current requirements baseline compiled on 13 October 2026**. It traces available research to the existing prototype and proposed next iteration; it is not evidence that the team recorded these exact requirements in Week 8.
-
 ## Evidence to requirements
 
-All interview references use the [combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf), containing Interviews 1–4. Interview sources were consolidated on 19 October 2026; the original requirements baseline remains dated above.
+All interview references use the [combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf), containing Interviews 1–4.
 
 | ID | Experience requirement | Evidence | Current status | Acceptance check |
 | --- | --- | --- | --- | --- |
@@ -53,4 +51,4 @@ This table is an explicit analytical mapping for the project, not a claim that t
 
 The physical firmware recognises Nayaka and Syifa as one configured pair. Four-person registration, arbitrary friend groups, venue routing, indoor localisation, wrist-relative direction, haptic motors, music synchronisation and emergency-service integration are outside its implemented scope. The web simulator can represent a larger group, but simulated results do not establish group radio performance.
 
-Requirements should be updated after actual user tests. Record the date, evidence, changed requirement and reason in [[Evaluation and Iteration]], with corresponding tasks in GitHub Projects.
+Requirements should be updated after actual user tests. Record the evidence, changed requirement and reason in [[Evaluation and Iteration]]. The team coordinates through WhatsApp and in-class discussions.

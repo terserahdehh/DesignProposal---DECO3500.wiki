@@ -64,15 +64,15 @@ Use actual screenshots and photos. Do not present a rendered concept image as a 
 - [x] Linked wiki home and documentation structure.
 - [x] Design Process Overview and dedicated Ethical Considerations wiki pages.
 - [x] Research synthesis, requirements, prototype scope/usage and evaluation synthesis.
-- [x] Current evidence-based progress snapshot; a template for genuine meeting records.
-- [ ] Add actual dated internal stand-up records and the verified Week 9 record.
+- [x] Week 9 presentation and tutor feedback summary, Week 12 progress, and team coordination records in [[Standup and Progress Records]].
 - [ ] Add full method, prototype/version, task outcomes and iteration status for the supplied five-participant testing evidence; see [the summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md).
 - [ ] Check outdoor direction with two independent phones, or disclose the unverified scope at exhibit.
 - [x] Attach final A2 portrait poster and produced promotional materials.
 - [ ] Attach current de-identified screenshots/photos and publish appropriate local verification evidence.
-- [ ] Confirm “who did what” and the team's actual name.
+- [x] Document team-confirmed contributions in [[Standup and Progress Records]] and [[Design Process Overview]].
+- [ ] Confirm the team name used for submission.
 - [x] Link wiki, poster, promotional files and prototype from the root README.
-- [ ] Keep tasks/issues in GitHub Projects.
+- [x] Document WhatsApp and in-class discussions as the team's coordination channels.
 - [ ] Review research data and credentials, then arrange public repository and staff-accessible wiki as required by the brief.
 - [ ] Export Design Process Overview + Ethical Considerations into **TeamName_3DesignPrototype.pdf**.
 - [ ] Submit the repository URL and PDF by **3pm Monday, Week 13**.
