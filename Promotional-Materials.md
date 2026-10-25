@@ -2,7 +2,7 @@
 
 # Stay connected. Feel the moment.
 
-PulseBand helps friends communicate and reconnect during concerts and music festivals. The materials below explain the problem, the core interactions and the prototype without requiring a live presentation.
+PulseBand helps friends communicate and reconnect during concerts and music festivals. Our website, videos, poster and brochure introduce the idea and show how the prototype works.
 
 **[Explore the promotional website ↗](https://deco-3500-website-promo.vercel.app/)** · [View the repository's media folder](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/README.md) · [Return to the main README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md)
 

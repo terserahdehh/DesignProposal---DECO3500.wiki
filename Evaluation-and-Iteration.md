@@ -2,7 +2,7 @@
 
 ## What has been evaluated
 
-User evaluation and engineering verification answer different questions. A reliable transport does not prove that recipients understand a message, and a clearly understood mock-up does not prove hardware reliability.
+We evaluated the concept and interface with users, and tested the code and physical bands separately. Both mattered: a message can reach a band without being understood by the wearer, while an easy-to-follow mock-up can still be difficult to build reliably.
 
 | Activity | Evidence | What it can establish | Limit |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ User evaluation and engineering verification answer different questions. A relia
 
 Amy's source describes P1 as a regular concertgoer familiar with smartwatches and P2 as an occasional attendee with less compass experience. The purpose was to explore interpretation, not to establish representative usability scores. The results are qualitative; the records do not provide task-completion rates or average timings.
 
-## Later testing — direction, proximity and simplicity
+## Friend-finding testing
 
 **[Read the Usability Testing Transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages
 
@@ -30,7 +30,7 @@ The later friend-finding evaluation extends the early concept feedback and proxy
 
 These are qualitative findings and reported design directions, rather than measured success rates or proof that each change is implemented in current firmware. The transcript provides the post-test discussion; the full task protocol, testing date, independent task records, outdoor two-phone GPS validation and crowded-venue positioning checks are not documented in these materials. See the [sourced testing summary](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-summary.md) for the evidence boundaries.
 
-## Consolidated findings and iteration
+## What we learnt and how it relates to the design
 
 | Finding | Design consequence | Current response | Remaining work |
 | --- | --- | --- | --- |
@@ -45,9 +45,9 @@ These are qualitative findings and reported design directions, rather than measu
 | Location sharing can create pressure to be trackable | Give visible control and temporary use | Explicit start/stop; expiry; no firmware location persistence | Per-search consent, watch privacy mode and session ending still pending |
 | Rotary and touch controls have different risks | Compare real interaction rather than preference alone | Current implemented pair uses LCD touch controls | No rotary-versus-touch comparison established |
 
-These are research-to-design relationships. A current feature matching an earlier recommendation is not proof that every subsequent engineering change was caused by that evaluation.
+The table connects the feedback to our current design and the parts that still need work.
 
-## Engineering changes and verification evidence
+## Software and hardware testing
 
 The October audit reports corrections to stale Bluetooth guidance, repeated popup sequences, location input validation, location updates after disconnection, conflicting owner identity and the deployed /phone route. The physical follow-up found unwanted touch actions from raw contact reports; the firmware now dispatches completed SingleClick release gestures and de-duplicates them. The report records confirmed finger response and an unchanged touch count during hands-off expiry testing.
 
@@ -57,7 +57,7 @@ Its physical follow-up reports **7 directional arc checks**, **26 display checks
 
 The audit describes reports and screenshots stored locally in ignored hardware/artifacts paths. Those files are not included in the public repository; the linked audit records the procedures and results.
 
-## Future evaluation
+## What we would test next
 
 A future two-person study would examine the complete interaction beyond the existing friend-finding feedback: preparing a message, interpreting it, agreeing who moves and recovering when location fails. The proposed setting is quiet and unobstructed, with voluntary participation, informed consent and the option to withdraw.
 
@@ -73,4 +73,4 @@ A future two-person study would examine the complete interaction beyond the exis
 
 The proposed measures are task completion, assistance, time, errors and both users' interpretations. Comfort, visibility, voluntary sharing and the distribution of setup work are also relevant. Device receipt alone would not count as successful human communication.
 
-This is a future study design, not a completed evaluation. Per-search consent and structured reply controls are not implemented, so their usability has not been tested.
+These tasks describe further testing. Per-search consent and structured replies would also need to be built before we could evaluate them.

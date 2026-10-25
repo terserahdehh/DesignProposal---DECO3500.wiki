@@ -2,9 +2,9 @@
 
 ## Purpose and framework
 
-PulseBand's ethical aim is to help friends communicate and reconnect while preserving each person's autonomy and attention. A useful wearable should not make continuous tracking a social obligation, imply that an uncertain arrow is safe navigation, or encourage reliance on an unverified emergency response.
+We want PulseBand to help friends stay connected without making anyone feel they have to be tracked. The design also needs to be clear about its limits: an approximate arrow is not a safe walking route, and an SOS to a friend does not contact emergency services.
 
-This page applies the **Ethical Disclaimer** tool from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer): describe context, identify affected stakeholders, make intentions explicit, imagine harmful situations and allocate design responsibilities. The risk judgments below apply the tool to our prototype and research findings.
+For this analysis, we use the **Ethical Disclaimer** tool from [Ethics for Designers](https://www.ethicsfordesigners.com/ethical-disclaimer). It helps us look at the context, who could be affected, what might go wrong and our responsibilities as designers.
 
 Loke and Matthews' (2020) *Scaffolding of Interaction Design Education Towards Ethical Design Thinking* treats ethics and values as part of interaction design education. Its [published abstract](https://doi.org/10.1007/978-981-15-5780-4_8) supports integrating value-sensitive reflection into design. We use the Ethical Disclaimer to structure our analysis of stakeholders, risks and design responsibilities.
 
@@ -14,7 +14,7 @@ Friends at loud, crowded events coordinate using gestures, group chats, landmark
 
 The implemented hardware is one fixed two-band pair. Phone location is required for guidance; the boards have no GPS, magnetometer or vibration motor. Location can be inaccurate or suspended by the browser. Messages need powered bands within ESP-NOW range. These conditions affect what a wearer may reasonably trust.
 
-## 2. Affected stakeholders
+## 2. Who could be affected
 
 | Stakeholder | Benefit or interest | Potential burden or harm |
 | --- | --- | --- |
@@ -27,13 +27,13 @@ The implemented hardware is one fixed two-band pair. Phone location is required 
 | Team, teaching staff and future maintainers | Understandable evidence and implementation | Unsupported claims, exposed keys or incomplete evidence |
 | Venue operators and the environment | Reusable optional devices | Cost, maintenance, battery handling and electronic waste |
 
-## 3. Design intentions
+## 3. What we want the design to support
 
-We intend to support brief, voluntary communication between trusted friends; provide approximate guidance with visible uncertainty; keep essential functions understandable without sound; and expose failure states. We intend to move infrequent typing to the companion interface and keep wrist actions short. The design should preserve a person's choice to take a break, separate, decline sharing or continue without the group.
+Our aim is to keep messages quick, make location uncertainty visible and let people choose when to share. Typing happens on the companion page so the wrist interaction can stay short. People should be able to take a break or do something separately without feeling they are letting the group down.
 
 Our prototype should let visitors distinguish demonstration effects from real communication. Device acknowledgement must not be described as a wearer reading or agreeing with a message. Neither simulated nor physical SOS should imply staff or emergency-service integration.
 
-## 4. Foreseeable harmful situations and responses
+## 4. Risks and design responses
 
 | Situation | Current protection evidenced in code | Remaining design responsibility |
 | --- | --- | --- |
@@ -50,13 +50,13 @@ Our prototype should let visitors distinguish demonstration effects from real co
 
 ## 5. Responsibilities and boundaries
 
-**The design team is responsible for** honest scope labels, intelligible failure states, controllable sharing, usable cancellation, accessible alternatives and safe evaluation. The team must also verify that claims match the tested prototype and de-identify published research. Technical uncertainty does not remove responsibility for how the interface encourages users to act.
+**Our responsibility as a team** is to explain what works, make errors understandable and give users control over sharing and cancellation. We also need to describe our tests accurately and protect participant information. The technical limits matter because people may act on what the screen tells them.
 
 **Shared responsibilities** include agreeing a checkpoint and interpreting a message together. Users should be able to decide whether to move, wait or decline. Venue staff retain their existing roles; a peer alert does not delegate a response to them. We should design clear expectations rather than shift every burden to a main group organiser.
 
-**Conditions outside the prototype's direct control** include phone location quality, radio interference, browser suspension and venue barriers. We cannot guarantee these conditions. Our responsibility is to surface their impact, stop misleading guidance and preserve usable social fallbacks.
+**Some conditions are outside our control**, including phone location accuracy, radio interference, the browser pausing updates and barriers at the venue. The interface needs to make problems visible so friends can fall back on a meeting point or another way to contact each other.
 
-## Location and data lifecycle
+## Location and stored data
 
 The companion page sends a selected device's coordinates only after a user starts sharing. Automatic mode requests new fixes every 20 seconds while available. Both bands need independent fresh fixes; firmware expires locations after 60 seconds. Stop sharing ends browser acquisition and requests firmware clearing. If clearing is unconfirmed, the interface reports it rather than claiming removal. Switching wearer or transport and disconnecting stops updates; an existing band fix can remain until expiry.
 

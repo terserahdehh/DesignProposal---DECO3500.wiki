@@ -2,9 +2,9 @@
 
 ## Opportunity
 
-Help friends exchange essential intentions and reconnect during concerts and festivals when speech, phone handling or venue internet are inconvenient, while preserving attention, autonomy and awareness of the physical environment.
+We wanted friends to send quick updates and find each other at concerts without relying on calls or repeatedly checking a phone. The interaction also needs to respect their choice to share location and keep their attention on the event and their surroundings.
 
-## Evidence to requirements
+## From research to requirements
 
 All interview references use the [combined Interview Transcripts PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf), containing Interviews 1–5.
 
@@ -34,7 +34,7 @@ All interview references use the [combined Interview Transcripts PDF](https://gi
 
 ## Social and location framework
 
-We use communication, coordination and cooperation as design lenses, together with physical location and time:
+We considered what people need to communicate, how they agree on a plan and how location and timing affect that interaction:
 
 | Lens | PulseBand application | Design question |
 | --- | --- | --- |
@@ -45,9 +45,9 @@ We use communication, coordination and cooperation as design lenses, together wi
 | Space | Friends distributed within one venue; obstacles and crowds affect movement | Can an approximate direct bearing be interpreted safely? |
 | Time | Short asynchronous signals; near-real-time phone updates with expiry | What happens when a message or position is delayed? |
 
-This mapping connects the social interaction to physical location and time. It explains our design reasoning; the implemented features and boundaries are described below.
+These questions helped us connect the wearable features to the situation in which friends would use them.
 
-## Scope boundaries
+## What the prototype supports
 
 The physical firmware recognises Nayaka and Syifa as one configured pair. Four-person registration, arbitrary friend groups, venue routing, indoor localisation, wrist-relative direction, haptic motors, music synchronisation and emergency-service integration are outside its implemented scope. The web simulator can represent a larger group, but simulated results do not establish group radio performance.
 

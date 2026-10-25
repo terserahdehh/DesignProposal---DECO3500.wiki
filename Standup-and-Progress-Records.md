@@ -15,27 +15,27 @@
 
 ## Team coordination
 
-The team coordinated through WhatsApp and discussions in class. The following Week 9 and Week 12 summaries were reconstructed from the team's recollection and the Week 9 presentation.
+We coordinated through WhatsApp and discussions in class. These summaries are based on our recollection and the Week 9 presentation.
 
 ## Week 9 progress presentation
 
 ### Progress presented
 
-The team presented the PulseBand concept, research-to-requirement mapping, early sketches, interaction frameworks and a browser-based wearable interface. The interface demonstrated predefined messages, Find Friend and SOS navigation. Message delivery, friend direction, distance and Bluetooth behaviour were still simulated; the physical hardware had not yet been integrated.
+In Week 9, we presented our research findings, requirements, sketches, design frameworks and browser prototype. The interface demonstrated predefined messages, Find Friend and SOS navigation. Message delivery, friend direction, distance and Bluetooth behaviour were still simulated; the physical hardware had not yet been integrated.
 
 ### Tutor feedback and team response
 
-The tutor was concerned that friend-finding, a main feature of the project, was still simulated. The team was encouraged to begin implementing and testing the real system. The team explained its plan to purchase ESP32 round touch LCD boards for the final prototype.
+Our tutor was concerned that Find Friend was still simulated, since it was one of our main features. The feedback was to start building and testing the real system. We explained that we planned to buy ESP32 round touch LCD boards for the final prototype.
 
-Following this feedback, the team prioritised physical hardware integration and real communication. Nayaka mainly handled hardware and coding, with Serafina and Syifa helping. Amy focused on the video during this stage. Coordination continued through WhatsApp and in-class discussions.
+After this feedback, we focused on getting the physical hardware and communication working. Nayaka mainly handled hardware and coding, with Serafina and Syifa helping. Amy focused on the video during this stage. Coordination continued through WhatsApp and in-class discussions.
 
 ## Week 12 progress
 
-By Week 12, the project had progressed from the browser simulation to a physical ESP32 prototype. Bluetooth supported the companion-page connection to a band, while the two configured bands communicated directly using ESP-NOW. Friend distance and direction used externally supplied coordinates rather than direct Bluetooth proximity measurement.
+By Week 12, we had a working physical prototype using the ESP32 boards. Bluetooth supported the companion-page connection to a band, while the two configured bands communicated directly using ESP-NOW. Friend distance and direction used externally supplied coordinates rather than direct Bluetooth proximity measurement.
 
 The bands had no built-in GPS or magnetometer. Distance and north-referenced direction were approximate and depended on the supplied coordinates and their reported accuracy. This limited the precision of friend-finding, particularly at short distances, and did not establish reliable tracking in a concert crowd.
 
-The team also had a promotional website, brochure, poster and video materials. Serafina and Syifa created the promotional website and poster. Amy created the brochure. Amy created the video, and Serafina edited it. Nayaka mainly handled coding, hardware integration and deployment, with Serafina and Syifa assisting with hardware and coding.
+We also had our promotional website, brochure, poster and videos. Serafina and Syifa created the promotional website and poster. Amy created the brochure. Amy created the video, and Serafina edited it. Nayaka mainly handled coding, hardware integration and deployment, with Serafina and Syifa assisting with hardware and coding.
 
 See [[Prototype and Usage Guide]] for the implemented scope and [[Promotional Materials]] for the published artefacts.
 
@@ -53,7 +53,7 @@ See [[Prototype and Usage Guide]] for the implemented scope and [[Promotional Ma
 | Promotional materials | The promotional website, poster, brochure and videos are linked in [[Promotional Materials]]. |
 | Submission | Wiki navigation and supporting materials are available; the Wiki does not record PDF export or Blackboard submission status. |
 
-## What changed according to repository evidence
+## Development progress
 
 - Earlier phone-based concept representations developed into a code-built web wearable with navigable state and repeatable simulation controls.
 - Real WebRTC signals were added in a separate browser panel; the documentation distinguishes them from BLE and simulated band interaction.
@@ -61,11 +61,11 @@ See [[Prototype and Usage Guide]] for the implemented scope and [[Promotional Ma
 - The October hardware audit records fixes for stale direction, repeated popups, owner validation, deployed routing and touch noise, followed by physical checks.
 - The latest location-recovery work exposes fresh-fix retry, expiry and coarse laptop accuracy, rather than implying that Bluetooth pairing supplies location.
 
-See the [commit history](https://github.com/terserahdehh/DesignProposal---DECO3500/commits/main/), [hardware audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md) and [location troubleshooting](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/LOCATION_TROUBLESHOOTING.md). These show implementation activity; they do not substitute for meeting decisions or user evaluation.
+See the [commit history](https://github.com/terserahdehh/DesignProposal---DECO3500/commits/main/), [hardware audit](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/AUDIT-2026-10-12.md) and [location troubleshooting](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/LOCATION_TROUBLESHOOTING.md). These documents give more detail about the implementation and testing.
 
 ## Team contributions
 
-The team confirmed the following division of work. Responsibilities overlapped, with collaboration coordinated through WhatsApp and in class.
+This is how we divided the work. Some tasks overlapped, and we helped each other through WhatsApp and in-class discussions.
 
 | Team member | Contributions |
 | --- | --- |

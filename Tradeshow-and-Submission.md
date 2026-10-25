@@ -8,7 +8,7 @@ All materials are linked from the [main README](https://github.com/terserahdehh/
 
 ## Exhibit goal
 
-Let visitors experience the social interaction: one person sends a brief intention, another interprets it, and both decide how to reconnect. Every team member should be able to run the interaction and explain its purpose, research basis and limitations. The exhibit is a demonstration visitors can use, not only a narrated presentation.
+We want visitors to try PulseBand as a pair: one person sends a message and the other reads it, then they work out how to reconnect. The demonstration gives them a chance to use the controls and ask about the research, development and limitations.
 
 ## Two-user visitor scenario
 

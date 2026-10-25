@@ -1,10 +1,10 @@
 [[Home]] · [[Experience Requirements]] · [[Evaluation and Iteration]]
 
-## Research question and evidence
+## What we wanted to understand
 
 **How might technology help concert and festival attendees stay connected, communicate, and navigate crowded venues without distracting them from the live experience?**
 
-The research examines communication, separation, attention and accessibility in concert-going groups. **[Read all interview transcripts in one PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)**: five interviews across 26 pages. This is the single source for interview transcripts, replacing the earlier individual files.
+We looked at how people communicate, get separated and use their phones at concerts, as well as their different accessibility needs. **[Read all interview transcripts in one PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/interview-transcripts.pdf)**: five interviews across 26 pages. All five interviews are collected in this PDF.
 
 Participant labels P1–P5 below refer to Participants 1–5 in the combined PDF. Evaluation participant labels belong to separate sessions.
 
@@ -29,51 +29,51 @@ The survey screenshot shows **27 responses**. **48.1%** selected locating or reu
 
 The visible written responses describe poor reception, difficulty contacting a separated friend, loud music and crowded venues. Only the two percentages explicitly labelled in the screenshot are reported here. The original screenshot is preserved unchanged in the repository.
 
-## Consolidated findings
+## What we found
 
-### 1. Reliable coordination matters at moments of separation
+### 1. Finding each other is harder after getting separated
 
 P1 described returning after buying water and failing to locate the group; delayed messages and inaudible calls prolonged reconnection. P2 described moving to an agreed landmark after unsuccessful messaging. P3 also described agreeing on a spot because friends could not rely on calls when reception failed. P5 described separation caused by different entry queue numbers and delayed WhatsApp messages while coordinating with a friend. Together, these accounts show why a useful system must handle both intentional separation and changing locations.
 
-**Design implication:** prioritise short updates and reconnection. Keep a pre-agreed checkpoint as a social fallback. A direct radio link can reduce dependence on venue internet for the physical pair, but range and crowd reliability must be tested.
+**What this means for PulseBand:** we focused on short updates and finding friends again. The physical bands use a direct radio link, although its reliability in a crowd remains unverified. Agreeing on a meeting point is still a useful backup.
 
-### 2. Quick messages reduce interaction effort but need social meaning
+### 2. Short messages help, but need enough context
 
 P2 wanted essential messages without exposing a phone in the crowd. P1 described relaying information through the nearest friend and sometimes avoiding requesting a break. Amy's evaluation found that a status such as taking a break still leaves recipients unsure whether to follow, wait or continue.
 
-**Design implication:** let users prepare messages before the event and combine status with intention, for example “Taking a break - I'm okay” or “Meet at our checkpoint”. Keep the wearable menu short. Do not assume a delivery acknowledgement is human understanding.
+**What this means for PulseBand:** users can prepare messages before the event and keep the wrist menu short. Messages such as “Taking a break - I'm okay” or “Meet at our checkpoint” give a friend more context. A delivery confirmation alone does not tell us whether the friend understood.
 
-### 3. Group coordination work is uneven
+### 3. One person often ends up organising the group
 
 P2 described a relative preparing maps, tickets and schedules and then being asked for information repeatedly. P1 also described reliance on a main organiser. This suggests an opportunity to distribute essential information rather than create another tool that one person must manage for everyone.
 
-**Design implication:** each person should operate their own band and choose what to share. Evaluate the experience from sender and recipient roles, including who decides to move or wait.
+**What this means for PulseBand:** each person needs control over their own band and what they share. Sending a message is only part of the task; both friends still need to decide who moves or waits.
 
-### 4. Direction cues create expectations of precision
+### 4. An arrow can look more accurate than it is
 
 The early evaluation required an explanation of the lights. Amy's proxy users found the central arrow clearer, but warned that an exact number could imply precise tracking and a safe walking route.
 
-**Design implication:** combine an arrow, named friend and colour cue; disclose approximation and uncertainty. Current physical guidance is north-referenced and requires two phone locations. Avoid wording that instructs a wearer to follow the arrow as a safe route through barriers or crowds.
+**What this means for PulseBand:** the interface combines a friend name, colour and arrow. Physical direction uses two phone locations and points relative to north. It gives an approximate bearing, not a safe route through a crowd.
 
-### 5. Accessibility requires choice
+### 5. People need control over sensory feedback
 
 Research supports investigating visual and optional tactile cues without treating attendees' sensory preferences as uniform. Interviewees wanted control over vibration intensity and an off option, and worried about continuous or confusing vibration. P4’s account cautions against assuming that all hard-of-hearing attendees need the same support.
 
-**Design implication:** retain readable text and non-colour information. The simulator has a haptics on/off control and reduced-motion handling; the physical boards currently have no vibration motor. Adjustable physical intensity remains a requirement for any later haptic implementation.
+**What this means for PulseBand:** text and labels are important alongside colour. The simulator has a haptics on/off control and reduced-motion handling; the physical boards currently have no vibration motor. Adjustable physical intensity remains a requirement for any later haptic implementation.
 
-### 6. Autonomy affects trust and adoption
+### 6. Location sharing needs to be a choice
 
 P2 wanted optional use, clear sharing controls and reasonable cost. Amy's evaluation identified pressure to remain trackable and wanted consent and temporary sessions. P1 also wanted control over what was shared with the group.
 
-**Design implication:** design friend-finding as a voluntary, temporary interaction. The current /phone page explicitly starts and stops location updates, but does not implement a per-search acceptance or privacy mode on the watch.
+**What this means for PulseBand:** people need to choose when to share their location and when to stop. The current /phone page explicitly starts and stops location updates, but does not implement a per-search acceptance or privacy mode on the watch.
 
-## Literature and critical use of evidence
+## Other research
 
 Turchet, West and Wanderley's [musical haptic wearable research](https://doi.org/10.1007/s00779-020-01395-2), also [summarised by their laboratory](https://www.idmil.org/publication/touching-the-audience-musical-haptic-wearables-for-augmented-and-participatory-live-music-performances/), reports concert experiments in which appreciation of vibration varied. This supports investigating personalisation and adaptation. It does **not** establish that PulseBand's messages, direction or accessibility are effective; the devices and tasks differ.
 
 The research pack links online discussions about [finding friends without reception](https://www.reddit.com/r/aves/comments/11ewu0u/finding_people_at_raves_when_theres_no_cell/) and [phone use during coordination](https://www.reddit.com/r/aves/comments/1pglwa1/unpopular_opinion_i_hate_having_to_spend_so_much/). These discussions illustrate community concerns; they do not establish how common the problems are.
 
-## Limits and next research
+## Research limitations
 
 - This is a small qualitative sample and includes proxy users. It cannot represent all concerts, cultural contexts or accessibility needs.
 - Interview accounts are retrospective; they do not substitute for observation in the intended use environment.

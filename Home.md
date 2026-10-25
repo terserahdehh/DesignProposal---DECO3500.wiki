@@ -4,7 +4,7 @@
 
 # PulseBand
 
-**Your people. Always within reach.** A social wearable concept that helps friends communicate, reconnect and stay aware of each other at concerts and music festivals, without constantly checking their phones.
+**Your people. Always within reach.** PulseBand is our wearable concept for keeping in touch and finding friends at concerts and festivals, without constantly checking a phone.
 
 **[Explore the promotional website ↗](https://deco-3500-website-promo.vercel.app/)** · [Try the web prototype](https://pulseband-steel.vercel.app/) · [Physical-band companion](https://pulseband-steel.vercel.app/phone) · [Repository README](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/README.md)
 
