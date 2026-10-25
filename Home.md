@@ -57,7 +57,6 @@ Of **27 respondents**, **13 (48.1%)** chose locating or reuniting with friends a
 | [[Promotional Materials]] | Website, videos, poster, brochure and previews |
 | [[Ethical Considerations]] | Location, consent, inclusion, safety and research data |
 | [[Standup and Progress Records]] | Week 9 and Week 12 progress, tutor feedback and team contributions |
-| [[Tradeshow and Submission]] | Visitor interaction, pitch and submission preparation |
 
 ## Prototype scope
 
@@ -73,5 +72,3 @@ The current physical SOS uses **three separate OK confirmations** and sends to t
 - Serafina Nala Putri Setiawan
 - Syifa Ananda Widyati
 - Nguyen Minh Thao Vy
-
-*See [[Tradeshow and Submission]] for the visitor scenario and assessment deliverables.*

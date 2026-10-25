@@ -18,7 +18,6 @@
 ### Team and exhibit
 
 - [[Standup and Progress Records]]
-- [[Tradeshow and Submission]]
 
 [Promotional website ↗](https://deco-3500-website-promo.vercel.app/)
 
