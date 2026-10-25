@@ -12,6 +12,12 @@
   <img src="https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/promotional-materials/images/pulseband-pair.png" alt="PulseBand pair visual from the promotional website, showing Nayaka and Syifa connected" width="620">
 </p>
 
+## Assessment submission
+
+**[Download the Team 16 submission PDF](https://github.com/terserahdehh/DesignProposal---DECO3500/raw/refs/heads/main/16_DesignPrototypeDocs.pdf)** · [[Submission and Checklist]] · [[Deployment and Validation]]
+
+The single PDF exports [[Design Process Overview]] and [[Ethical Considerations]] with the supplied team cover. The checklist maps the brief to evidence and records remaining team actions.
+
 ## Built for the moments when staying connected gets hard
 
 Loud music makes conversation difficult. Moving crowds separate friends. Weak reception delays messages. PulseBand focuses on brief wrist interactions that help people communicate and return attention to the performance.
