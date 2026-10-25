@@ -4,6 +4,12 @@
 
 We coordinated through WhatsApp and discussions in class. These summaries are based on our recollection and the Week 9 presentation.
 
+## Attendance confirmation recorded on 25 October 2026
+
+The team confirmed that everyone attended the Week 9 stand-up and Week 12 tradeshow. This records the team's confirmation on this date; it does not independently establish assessed speaking, marks or the quality of visitor interaction. Amy in the contribution table is Nguyen Minh Thao Vy.
+
+The existing summaries below are retrospective. Additional genuine dated internal meeting records should identify attendees, decisions, blockers and next steps if they are available. This audit does not invent historical meetings or backdate records. Current remaining work is tracked in [repository issues](https://github.com/terserahdehh/DesignProposal---DECO3500/issues); a GitHub Project must still be linked using an account with Project access. See [[Submission and Checklist]].
+
 ## Week 9 progress presentation
 
 ### Progress presented
