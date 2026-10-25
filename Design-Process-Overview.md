@@ -21,7 +21,7 @@ The survey helped us choose the main problems, while the interviews helped us un
 
 ## From concept to wearable interaction
 
-Our early concept showed the wristband interface on a phone, with different colours for friends and prepared messages. Feedback from the early evaluations helped us understand what was clear and what was confusing. People liked the idea of quick interactions and could follow the Back, OK and Next controls, but the meaning of the lights needed explanation. An exact distance could also make the direction seem more accurate than it really was. These findings helped us think about clearer cues and how to explain the limits of friend-finding. In Serafina's concept testing, two participants liked prepared messages, customisation and the simple watch design. One suggested clear instructions or a short video showing how to use it. In Syifa's walkthrough, one participant needed clearer button and colour explanations, wanted permission before being found, and suggested more specific messages and replies. They also raised concerns about accidental SOS use.
+Our early concept showed the wristband interface on a phone, with different colours for friends and prepared messages. The early evaluations by Nayaka, Amy, Serafina and Syifa used web screens or mock-ups, before the physical bands were ready. Feedback from the early evaluations helped us understand what was clear and what was confusing. People liked the idea of quick interactions and could follow the Back, OK and Next controls, but the meaning of the lights needed explanation. An exact distance could also make the direction seem more accurate than it really was. These findings helped us think about clearer cues and how to explain the limits of friend-finding. In Serafina's concept testing, two participants liked prepared messages, customisation and the simple watch design. One suggested clear instructions or a short video showing how to use it. In Syifa's walkthrough, one participant needed clearer button and colour explanations, wanted permission before being found, and suggested more specific messages and replies. They also raised concerns about accidental SOS use.
 
 Our current web interface retains simple navigation, friend names and colour labels. Finding a friend displays a central direction cue alongside lights; simulation controls allow the team to change proximity, direction and availability explicitly. Quick signals include status and intention, such as taking a break or meeting up. Confirmation and result screens make actions visible. A separate red SOS control requires three OK confirmations, with cancellation available.
 
@@ -43,9 +43,9 @@ The hardware has no GPS or magnetometer. Each wearer therefore needs to share th
 
 The arrow disappears when the location is too old or uncertain to give useful guidance. During development, we also worked on repeated message popups, connection problems and touch controls. If the location is unreliable, showing no direction is more useful than leaving a misleading arrow on screen.
 
-## Find Friend testing
+## Physical prototype testing
 
-Five participants gave feedback on friend-finding and proximity. They found the direction cue useful but noticed that it could be inconsistent when moving sideways. Changes in brightness were hard to see, and the four proximity dots were not clear. This showed us where the interface still needed work: direction should be more consistent, proximity changes more noticeable and the display less crowded.
+Five participants tried Find Friend using two physical ESP32 bands and gave feedback on the arrow, proximity lights and dots on the display. They found the direction cue useful but noticed that it could be inconsistent when moving sideways. Changes in brightness were hard to see, and the four proximity dots were not clear. This showed us where the interface still needed work: direction should be more consistent, proximity changes more noticeable and the display less crowded.
 
 ## Evaluation and critical reflection
 

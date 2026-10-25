@@ -1,14 +1,22 @@
 [[Home]]
 
-## Early feedback
+## Early web prototype testing
 
-We first used the browser prototype to explore the screens, messages and Find Friend interaction. This let people comment on the idea before we had the physical bands.
+These sessions used the early web interface or screen mock-ups, before the physical bands were ready. We explained the idea and asked people what they understood and expected. Messaging, friend-finding and SOS were still simulated.
 
-The early feedback was positive about short messages and a wrist-worn device. However, the lights were not always easy to understand. Some people needed an explanation of what the colours and brightness meant. The arrow was easier to recognise as a direction cue.
+### Nayaka's testing
 
-In the scenario walkthrough, messages such as “Taking a break” also raised questions. Should the other person wait, follow or carry on? Participants wanted to know who would receive a message and whether it had arrived. They also wanted a choice about sharing their location.
+Nayaka presented the early wearable interface on a phone. Participants liked the idea of sending short messages without taking out a phone, especially when music made talking difficult. They preferred keeping the interaction simple.
 
-## Serafina's concept testing
+The lights needed more explanation: it was not immediately clear whether they showed a friend's direction or how close they were. Participants also thought the device would be most useful when separated from friends, rather than throughout the whole event. The session explored the concept, not working Bluetooth or location tracking.
+
+### Amy's testing
+
+Amy walked two participants through the early screens and festival scenarios. They liked prepared messages, but wanted clearer information about who would receive them and whether they had arrived. A message such as “Taking a break” left them unsure whether to wait, join the person or continue watching.
+
+They also wanted to know when someone was trying to find them and have a choice about sharing. The arrow was easier to understand than the light, but the distance could look too exact or suggest a safe walking route. SOS feedback raised questions about accidental presses and whether three confirmations would be easy during an emergency. These were reactions to the web interface and proposed behaviour, not tests of physical bands.
+
+### Serafina's testing
 
 Serafina showed the early concept to two participants. They liked the prepared messages because typing on a watch would be tedious, and liked being able to customise the messages. The simple menu, few buttons and familiar watch shape also appealed to them.
 
@@ -16,7 +24,7 @@ One participant suggested clear instructions or a short video showing how to use
 
 At this stage, friend-finding was still simulated. The discussion gave us feedback on the idea and design, rather than evidence of working location tracking.
 
-## Syifa's concept testing
+### Syifa's testing
 
 Syifa walked one participant through the early screens. They liked prepared messages and a simple menu, but needed an explanation of Back, Next and the friend colours. They wanted to know who was disconnected and who would receive a message.
 
@@ -24,9 +32,9 @@ They also found “Taking a Break” unclear and suggested messages such as “C
 
 The participant understood that SOS went to friends, but worried about accidental use or jokes. They suggested a cancellation period and clear information about who needed help. The session used the interface concept, not working tracking hardware.
 
-## Find Friend testing
+## Physical prototype testing
 
-The later testing involved five participants and focused on direction and proximity feedback.
+In the later Find Friend testing, five participants tried **two physical ESP32 bands**. They tested the direction arrow, proximity lights and the four dots on the display. This was separate from the earlier web prototype sessions.
 
 Participants found the direction cue useful, but said it could become confusing when moving sideways. Changes in light brightness were also difficult to notice. The four proximity dots did not add much useful information and made the display harder to understand.
 
@@ -52,7 +60,7 @@ These findings point towards clearer direction, stronger proximity feedback and 
 
 **Keep SOS understandable.** The current version needs three OK presses to send an alert to the paired friend. It does not contact event staff. Earlier feedback raised concerns about whether three presses would be easy enough in a stressful situation.
 
-## Checking the physical prototype
+## Other checks on the physical bands
 
 Alongside user feedback, we tested messages between the two bands, saved messages, incoming popups, touchscreen controls and SOS confirmation. Development also involved fixing repeated popups, connection problems and unwanted touch actions.
 
@@ -62,7 +70,7 @@ These checks helped us get the prototype working. They do not tell us how reliab
 
 - [Syifa's concept testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/syifa/usability-test-01.md)
 - [Serafina's concept testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/serafina/usability-test-01.md)
-- [Early concept feedback](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md)
-- [Scenario walkthrough](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/evaluation.md)
-- [Find Friend testing transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)
+- [Nayaka's early web prototype testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/andhika-nayaka/usability-test-01.md)
+- [Amy's early web prototype testing](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/amy/evaluation.md)
+- [Physical Find Friend testing transcript](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)
 - [Testing video](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4)

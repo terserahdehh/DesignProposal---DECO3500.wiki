@@ -52,7 +52,7 @@ Of **27 respondents**, **13 (48.1%)** chose locating or reuniting with friends a
 | [[Design Process Overview]] | Opportunity, evidence, evolution, design decisions and contributions |
 | [[Research and Insights]] | Interview and evaluation synthesis with source evidence |
 | [[Experience Requirements]] | Research translated into requirements and priorities |
-| [[Evaluation and Iteration]] | Five-participant testing summary, earlier evaluations and engineering checks |
+| [[Evaluation and Iteration]] | Physical-band testing with five participants and early web prototype feedback |
 | [[Promotional Materials]] | Website, videos, poster, brochure and previews |
 | [[Ethical Considerations]] | Location, consent, inclusion, safety and research data |
 | [[Standup and Progress Records]] | Week 9 and Week 12 progress, tutor feedback and team contributions |

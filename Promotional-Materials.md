@@ -20,7 +20,7 @@ Introduces the PulseBand concept and wearable experience.
 
 **1:15** · [Watch on the website](https://deco-3500-website-promo.vercel.app/#testing) · [Open the original MP4 on GitHub](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/promotional-materials/videos/usability-testing.mp4)
 
-**[Read the usability-testing transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages. Five participants gave feedback on friend-finding. They found the direction useful, but noticed inconsistent cues when moving sideways, small changes in brightness and confusing proximity dots.
+**[Read the usability-testing transcript (PDF)](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/research-findings/team/usability-testing-transcript.pdf)** · 3 pages. Five participants tried friend-finding using two physical ESP32 bands. They found the direction useful, but noticed inconsistent cues when moving sideways, small changes in brightness and confusing proximity dots.
 
 ## A2 poster
 
