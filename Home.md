@@ -60,7 +60,7 @@ Of **27 respondents**, **13 (48.1%)** chose locating or reuniting with friends a
 
 ## Prototype scope
 
-The physical proof of concept connects two configured ESP32 bands, **Nayaka and Syifa**, for direct messages, saved presets and incoming popups. Physical direction is an approximate north-referenced bearing from two independently shared phone locations. The bands have no GPS, magnetometer or attached vibration motor. The original web simulator's group delivery, proximity and direction are simulated; its separate WebRTC and Bluetooth panels demonstrate real transports.
+The physical proof of concept connects two ESP32 bands for direct messages, saved presets and incoming popups. Physical direction is an approximate north-referenced bearing from two independently shared phone locations. The bands have no GPS, magnetometer or attached vibration motor. The original web simulator's group delivery, proximity and direction are simulated; its separate WebRTC and Bluetooth panels demonstrate real transports.
 
 The current physical SOS uses **three separate OK confirmations** and sends to the paired friend. See [[Prototype and Usage Guide]] for the behaviour of each version and [the hardware quick start](https://github.com/terserahdehh/DesignProposal---DECO3500/blob/main/hardware/QUICK_START.md) for the physical setup.
 
